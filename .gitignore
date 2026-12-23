@@ -1,0 +1,25 @@
+node_modules/
+test-results/
+*.zip
+.DS_Store
+__pycache__/
+
+# Game distributions and personal progress stay outside the player repository.
+*.pak
+*.PAK
+*.dizzy-state
+*.gam
+*.sav
+*.sna
+*.tap
+*.tzx
+*.z80
+*.rar
+*.7z
+*.tar
+*.tar.gz
+*.tgz
+*.exe
+*.dll
+games/
+games_lib/

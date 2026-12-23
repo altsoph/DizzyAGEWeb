@@ -1,0 +1,191 @@
+{
+  "checked": "2026-12-05",
+  "method": "HEAD",
+  "origin": "https://altsoph.com",
+  "results": [
+    {
+      "id": "dizzy-the-ultimate-cartoon-adventure-dizzyage-remake",
+      "url": "https://yolkfolk.com/download.php?id=2345",
+      "status": 200,
+      "type": "application/zip",
+      "cors": null,
+      "filename": "attachment; filename=\"tuca.remake.v1.4.zip\""
+    },
+    {
+      "id": "treasure-island-dizzy-dizzyage-remake",
+      "url": "https://yolkfolk.com/download.php?id=2397",
+      "status": 200,
+      "type": "application/zip",
+      "cors": null,
+      "filename": "attachment; filename=\"TID_DIZZYAGE_V2.4.zip\""
+    },
+    {
+      "id": "fantasy-world-dizzy-dizzyage-remake",
+      "url": "https://yolkfolk.com/download.php?id=2426",
+      "status": 200,
+      "type": "application/zip",
+      "cors": null,
+      "filename": "attachment; filename=\"fwd.remake.v2.1.zip\""
+    },
+    {
+      "id": "dizzy-3-and-a-half-dizzyage-remake",
+      "url": "https://yolkfolk.com/download.php?id=2570",
+      "status": 200,
+      "type": "application/zip",
+      "cors": null,
+      "filename": "attachment; filename=\"dizzy3.5_v2.zip\""
+    },
+    {
+      "id": "magicland-dizzy-dizzyage-remake",
+      "url": "https://yolkfolk.com/download.php?id=2438",
+      "status": 200,
+      "type": "application/zip",
+      "cors": null,
+      "filename": "attachment; filename=\"magicland.remake.v2.0.zip\""
+    },
+    {
+      "id": "spellbound-dizzy-dizzyage-remake",
+      "url": "https://yolkfolk.com/download.php?id=2562",
+      "status": 200,
+      "type": "application/zip",
+      "cors": null,
+      "filename": "attachment; filename=\"SpellboundDizzy_DizzyAGERemake.zip\""
+    },
+    {
+      "id": "dizzy-prince-of-the-yolkfolk-dizzyage-remake",
+      "url": "https://yolkfolk.com/download.php?id=2573",
+      "status": 200,
+      "type": "application/zip",
+      "cors": null,
+      "filename": "attachment; filename=\"poty.remake.v2.0.zip\""
+    },
+    {
+      "id": "crystal-kingdom-dizzy-dizzyage-remake",
+      "url": "https://yolkfolk.com/download.php?id=2584",
+      "status": 200,
+      "type": "application/zip",
+      "cors": null,
+      "filename": "attachment; filename=\"CrystalKingdomDizzy_DizzyAGERemake.zip\""
+    },
+    {
+      "id": "dizzy-and-the-emerald-eye",
+      "url": "https://yolkfolk.com/download.php?id=1566",
+      "status": 200,
+      "type": "application/zip",
+      "cors": null,
+      "filename": "attachment; filename=\"emeraldeye_v3.0.zip\""
+    },
+    {
+      "id": "lost-woods-dizzy-dizzyage-remake",
+      "url": "https://yolkfolk.com/download.php?id=5270",
+      "status": 200,
+      "type": "application/zip",
+      "cors": null,
+      "filename": "attachment; filename=\"LostWoodsDizzy_Reptar_Slider_DizzyAGE.zip\""
+    },
+    {
+      "id": "winter-world-dizzy",
+      "url": "https://yolkfolk.com/download.php?id=6898",
+      "status": 200,
+      "type": "application/zip",
+      "cors": null,
+      "filename": "attachment; filename=\"WinterWorldDizzy.zip\""
+    },
+    {
+      "id": "dizzy-and-the-other-side",
+      "url": "https://yolkfolk.com/download.php?id=6767",
+      "status": 200,
+      "type": "application/zip",
+      "cors": null,
+      "filename": "attachment; filename=\"tos.zip\""
+    },
+    {
+      "id": "summer-blast-dizzy",
+      "url": "https://yolkfolk.com/download.php?id=7040",
+      "status": 200,
+      "type": "application/zip",
+      "cors": null,
+      "filename": "attachment; filename=\"SummerBlastDizzy.zip\""
+    },
+    {
+      "id": "ghastly-getaway-dizzy-original",
+      "url": "https://yolkfolk.com/download.php?id=2229",
+      "status": 200,
+      "type": "application/zip",
+      "cors": null,
+      "filename": "attachment; filename=\"GhastlyGetawayDizzy_Pogie_DizzyAGE.zip\""
+    },
+    {
+      "id": "log-cabin-dizzy-original",
+      "url": "https://yolkfolk.com/download.php?id=4189",
+      "status": 200,
+      "type": "application/zip",
+      "cors": null,
+      "filename": "attachment; filename=\"LogCabinDizzy.zip\""
+    },
+    {
+      "id": "dizzy-night-at-the-museum",
+      "url": "https://yolkfolk.com/download.php?id=2826",
+      "status": 200,
+      "type": "application/zip",
+      "cors": null,
+      "filename": "attachment; filename=\"Dizzy-NightAtTheMuseum.zip\""
+    },
+    {
+      "id": "dizzy-and-the-ring-of-zaks",
+      "url": "https://yolkfolk.com/download.php?id=2794",
+      "status": 200,
+      "type": "application/zip",
+      "cors": null,
+      "filename": "attachment; filename=\"DizzyAndTheRingOfZaks_trz_DizzyAGE.zip\""
+    },
+    {
+      "id": "fantastic-dizzy-home-alone",
+      "url": "https://yolkfolk.com/download.php?id=2837",
+      "status": 200,
+      "type": "application/zip",
+      "cors": null,
+      "filename": "attachment; filename=\"FantasticDizzyHomeAlone.zip\""
+    },
+    {
+      "id": "dizzy-the-last-hero",
+      "url": "https://yolkfolk.com/download.php?id=2865",
+      "status": 200,
+      "type": "application/zip",
+      "cors": null,
+      "filename": "attachment; filename=\"Dizzy-TheLastHero.zip\""
+    },
+    {
+      "id": "dizzy-x-journey-to-russia-dizzyage-remake",
+      "url": "https://yolkfolk.com/download.php?id=2909",
+      "status": 200,
+      "type": "application/zip",
+      "cors": null,
+      "filename": "attachment; filename=\"DizzyX-JourneyToRussia(DizzyAGERemake).zip\""
+    },
+    {
+      "id": "dizzy-in-the-dungeons-dizzyage-remake",
+      "url": "https://yolkfolk.com/download.php?id=6500",
+      "status": 200,
+      "type": "application/zip",
+      "cors": null,
+      "filename": "attachment; filename=\"DizzyInTheDungeons(DizzyAGERemake).zip\""
+    },
+    {
+      "id": "fantasy-world-daisy",
+      "url": "https://yolkfolk.com/download.php?id=8167",
+      "status": 200,
+      "type": "application/zip",
+      "cors": null,
+      "filename": "attachment; filename=\"FantasyWorldDaisy.zip\""
+    },
+    {
+      "id": "dizzy-at-alfred-s-bank",
+      "url": "https://yolkfolk.com/download.php?id=24223",
+      "status": 200,
+      "type": "application/zip",
+      "cors": null,
+      "filename": "attachment; filename=\"DizzyAtAlfredsBank_RossMayhew_DizzyAGE.zip\""
+    }
+  ]
+}

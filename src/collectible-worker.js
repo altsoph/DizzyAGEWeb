@@ -1,0 +1,2 @@
+import {analyzeCollectibles} from './engine/collectible-analysis.js';
+self.onmessage=event=>{try{self.postMessage({type:'complete',result:analyzeCollectibles(event.data)});}catch(error){self.postMessage({type:'error',message:error.message});}};

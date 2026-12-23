@@ -1,0 +1,60 @@
+{
+  "assets": [
+    {
+      "file": "dizzyage.gif",
+      "name": "DizzyAGE",
+      "source": "https://www.yolkfolk.com/dizzyage/common/dizzyage.gif",
+      "source_page": "https://www.yolkfolk.com/dizzyage/",
+      "retrieved": "2026-12-05",
+      "sha256": "f30ef42a103286f26f3435f625feafeaff01eec94ca05981a10bd4a9f2fb0239",
+      "bytes": 711,
+      "width": 35,
+      "height": 58,
+      "modified": false,
+      "attribution": "Alexandru and Cristina Simion; DizzyAGE",
+      "rights": "Original logo; copyright and trademark rights retained by the respective owners. No separate permissive image licence found."
+    },
+    {
+      "file": "gs9.gif",
+      "name": "GS9",
+      "source": "https://www.yolkfolk.com/dizzyage/common/gs9.gif",
+      "source_page": "https://www.yolkfolk.com/dizzyage/download.html",
+      "retrieved": "2026-12-05",
+      "sha256": "b997d81e518ed593c83029c4ffdf18e3ae7d32db54ed48fc0875df1afda939ae",
+      "bytes": 1122,
+      "width": 35,
+      "height": 58,
+      "modified": false,
+      "attribution": "Alexandru Simion; GS9",
+      "rights": "Original logo; copyright and trademark rights retained by the respective owners. No separate permissive image licence found."
+    },
+    {
+      "file": "oliver-twins.webp",
+      "name": "The Oliver Twins",
+      "source": "https://www.olivertwins.com/images/brand/oliver-twins-960.webp",
+      "source_page": "https://www.olivertwins.com/",
+      "retrieved": "2026-12-05",
+      "sha256": "2f31d177178bbca0f75ca2612a18258303284479a4bab65a2ec17168d0c98a16",
+      "bytes": 29996,
+      "width": 960,
+      "height": 219,
+      "modified": false,
+      "attribution": "The Oliver Twins",
+      "rights": "Original logo; copyright and trademark rights retained by the respective owners. No separate permissive image licence found."
+    },
+    {
+      "file": "altsoph.ico",
+      "name": "altsoph",
+      "source": "https://altsoph.com/theme/Skeleton/images/favicon.ico",
+      "source_page": "https://altsoph.com/",
+      "retrieved": "2026-12-05",
+      "sha256": "7ddf4b2e86aaddbff56b6adc4d347721a857999314c07f06c301244aa7175945",
+      "bytes": 1406,
+      "width": 16,
+      "height": 16,
+      "modified": false,
+      "attribution": "altsoph",
+      "rights": "Copyright altsoph. Used as the author logo."
+    }
+  ]
+}

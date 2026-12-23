@@ -1,0 +1,38 @@
+name: Player bug
+description: Report a reproducible problem with the player or a game.
+title: "[Bug] "
+body:
+  - type: markdown
+    attributes:
+      value: "Use Report a bug in the player to prepare technical details. Please link to the original game download. A .dizzy-state includes the game archive; do not attach one publicly without permission."
+  - type: input
+    id: game
+    attributes:
+      label: Game and version
+      description: Include the original download URL if available.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behaviour
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behaviour
+    validations:
+      required: true
+  - type: textarea
+    id: diagnostics
+    attributes:
+      label: Technical details
+      description: Paste the text report from the player, including the player version and browser/OS.
+      render: text

@@ -1,0 +1,88 @@
+{
+  "sourceVersion": "2.4",
+  "scope": "Registered API inventory and small synthetic renderer probes; not full native replay",
+  "api": {
+    "required": 174,
+    "registered": 173,
+    "implemented": 169,
+    "missing": [
+      "JoystickAxe"
+    ],
+    "unimplemented": [
+      "getch",
+      "gs_launch",
+      "gs_messagebeep",
+      "scanln"
+    ]
+  },
+  "probes": {
+    "viewportConstant": {
+      "registered": true,
+      "expected": true
+    },
+    "joystickAxis": {
+      "error": "Undefined GS9 function JoystickAxe\n  at probe (<v24-audit>:1)",
+      "expected": "0 with no joystick attached"
+    },
+    "blockingBrushFrame1": {
+      "material": 7,
+      "expected": 7
+    },
+    "blockingBrushFrame1Rotated": {
+      "material": 7,
+      "expected": 7
+    },
+    "fullMaterialWithDeclared2.2": {
+      "full": true,
+      "expected": true
+    },
+    "viewportOffsetWithoutMode2.2": {
+      "offset": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ]
+    },
+    "viewportOffsetWithMode2.2": {
+      "offset": [
+        12,
+        0
+      ],
+      "expected": [
+        12,
+        0
+      ]
+    },
+    "fullMaterialWithDeclared2.4": {
+      "full": true,
+      "expected": true
+    },
+    "viewportOffsetWithoutMode2.4": {
+      "offset": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ]
+    },
+    "viewportOffsetWithMode2.4": {
+      "offset": [
+        12,
+        0
+      ],
+      "expected": [
+        12,
+        0
+      ]
+    },
+    "viewportFlipPixels": {
+      "changed": true,
+      "expected": true
+    }
+  }
+}

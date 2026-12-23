@@ -1,0 +1,981 @@
+{
+  "asOf": "2026-12-17",
+  "scope": "Historical startup/translation regression reports; not a new whole-library replay of this release, not complete playthroughs. 420 outer calls of 28ms with action at selected menu/dialogue checkpoints; final numeric runtime states compared. One game has ZIP and folder/PAK distributions.",
+  "reportCount": 97,
+  "uniqueTitles": 96,
+  "duplicateTitles": {
+    "Grogg Island Dizzy": 2
+  },
+  "games": [
+    {
+      "id": "a_nice_cup_of_tea",
+      "title": "A Nice Cup Of Tea",
+      "sourceSha256": "b2de94537a8205b9ae1294888d0dac873e188847f8654c0f90a2a0241d156866",
+      "localizedSha256": "b2c228e12060797d5b23731e44985bef018888406b5cf9f60624e44a28d7bcd8",
+      "sourceFrames": 420,
+      "localizedFrames": 420,
+      "initialSimulationMatches": true,
+      "reportSha256": "0844b68720df383562cb17088d711a9fb63ba442b100160f50fdf9ced248745a"
+    },
+    {
+      "id": "almost-spellbound-dizzy",
+      "title": "Almost Spellbound Dizzy",
+      "sourceSha256": "445274731c5696fc6993ab5e31f871578d9947f42438427253e34cc5f9adeaeb",
+      "localizedSha256": "ac4ac0d69e608324836c9d3d9d49cd049a3bee98d6b84d17556cdd6f6f2d1b23",
+      "sourceFrames": 420,
+      "localizedFrames": 420,
+      "initialSimulationMatches": true,
+      "reportSha256": "9de1efa7c49d5ae4850f407b705c44989a7e1d66307ba61f784914cfd440ac12"
+    },
+    {
+      "id": "annie-s-legacy",
+      "title": "ANNIE'S LEGACY",
+      "sourceSha256": "ee59e5d722989229add017986a03bc82a289b5583d7aa948cbc2e6dc2ab2ee3d",
+      "localizedSha256": "4872aedb8bf0714064db1f6fff7ef35622f87dc1308bd0457e6d387cd24286cc",
+      "sourceFrames": 420,
+      "localizedFrames": 420,
+      "initialSimulationMatches": true,
+      "reportSha256": "56b0bcbd0b6a59c70a5324a8b1b41d731ee7f447e0ef0812b072640ca1508b1f"
+    },
+    {
+      "id": "another-family-affair",
+      "title": "ANOTHER FAMILY AFFAIR",
+      "sourceSha256": "1a7c68c24586045bfdce87d44a5c6f5b3b138f4b239226db3f22cd0a632fc5e6",
+      "localizedSha256": "72de51b4bf60205ad098468d7d61c13755dcb358a3104bb98a077995075aa53a",
+      "sourceFrames": 420,
+      "localizedFrames": 420,
+      "initialSimulationMatches": true,
+      "reportSha256": "9a11335525fdabe2b03c85da7875ad9ac7c058a4a4e232c737a0b70c302db958"
+    },
+    {
+      "id": "another-treasure-island-dizzy",
+      "title": "ANOTHER TREASURE ISLAND DIZZY",
+      "sourceSha256": "3113fa3cafd0387ce23c5836b0abe1e8b896b1bff2bc3341af7b135a8382982a",
+      "localizedSha256": "643340060a3b0b5bb01865f47210cbbe84ab4f29b1669282bf2b6e956853283b",
+      "sourceFrames": 420,
+      "localizedFrames": 420,
+      "initialSimulationMatches": true,
+      "reportSha256": "fdbfd3a4c2b7b473c2d6c4d3035330aee1a1883b350a98783a3e6eb44aced2ac"
+    },
+    {
+      "id": "back-to-magicland",
+      "title": "BACK TO MAGICLAND",
+      "sourceSha256": "674c53249c165b25abb84854a25e24ba5d4fce11c9f84ac0d94c32bdf9a43706",
+      "localizedSha256": "04884466ea55a8a718c41fc0dfd1e4ca786c5a907615a1d598f14415911c8d5b",
+      "sourceFrames": 420,
+      "localizedFrames": 420,
+      "initialSimulationMatches": true,
+      "reportSha256": "ba251321b76a13a35b07292d3348feb6e6610b441f9e66b9d08858e91a8bf5c4"
+    },
+    {
+      "id": "bah-humbug",
+      "title": "Bah Humbug",
+      "sourceSha256": "77a1dc710dbe74cb279a3b48836446c95018459275e0bc8be955c1a67315c8f4",
+      "localizedSha256": "402efb4973ea7d2fff29391bfa53d40422a0667133198814cb9eb69c27813450",
+      "sourceFrames": 420,
+      "localizedFrames": 420,
+      "initialSimulationMatches": true,
+      "reportSha256": "6eaa4f14087b9aeae1b2db84daa7dbd5f08f6b3adec40e5cf7306907366f2b1b"
+    },
+    {
+      "id": "big-top-dizzy-demo",
+      "title": "KO TAPU DIZZY - EPIC EDITION",
+      "sourceSha256": "38498985faebce46f9f4e5f343ffdf10210585bbac9a118cac11ba6cec8cddaa",
+      "localizedSha256": "5193909598bc40db2d05ab16ef05eb5c1b9be6e4561e59fdfbe37b5b06d15302",
+      "sourceFrames": 420,
+      "localizedFrames": 420,
+      "initialSimulationMatches": true,
+      "reportSha256": "3837ac52c2f63e49748755c4135f4a436c378eb6ed9aa799e94aff6c81c03fb7"
+    },
+    {
+      "id": "bubble-dizzy-too-demo",
+      "title": "BUBBLE DIZZY TOO DEMO EDITION",
+      "sourceSha256": "25b209e37ce1613fbb062dcae878191e7a12065c0dfe3fd67140b6dee66f489e",
+      "localizedSha256": "3e162e8d0c772c7ce1bf56d588ebd36c48ce23867b80b45fde903696d030e8b4",
+      "sourceFrames": 420,
+      "localizedFrames": 420,
+      "initialSimulationMatches": true,
+      "reportSha256": "aa05a4c89afb929979a221f55e2f5d775ccd6569d055e572ada05a572fb3b438"
+    },
+    {
+      "id": "crystal-kingdom-dizzy-dizzyage-remake",
+      "title": "Crystal Kingdom Dizzy Remake",
+      "sourceSha256": "44c70bf45fe52a374affd560fddc439f58b47b8944fc4b97caf70e5d007be308",
+      "localizedSha256": "6252cd0eafb7c9a2352b12c8dfa75efb78735da816b6421e8592d3e765ab4dec",
+      "sourceFrames": 420,
+      "localizedFrames": 420,
+      "initialSimulationMatches": true,
+      "reportSha256": "b761691c42b8217944cd528c01451c7636a95239000f4ad8f3378f6b22233dbd"
+    },
+    {
+      "id": "daisy-dices-with-death",
+      "title": "DAISY DICES WITH DEATH",
+      "sourceSha256": "3adb4dbc6b9a11d1a858fe5ba22f7b01b5f466801012c9ca578e3bca05294106",
+      "localizedSha256": "27995e391e893690bb28e452ea45b578ac0376dda1074accdaab23d74a903ba4",
+      "sourceFrames": 420,
+      "localizedFrames": 420,
+      "initialSimulationMatches": true,
+      "reportSha256": "15eaebb28a8d569ba6469a1417ddddd2a4715ac64d127dc4c921e4a995c9b3c4"
+    },
+    {
+      "id": "daisy-goes-solo-part-1",
+      "title": "DAISY GOES SOLO",
+      "sourceSha256": "663337960ca00a8674d29f2a310ae2a88fc32502163765973cbfa4e197691e41",
+      "localizedSha256": "88da01c51398a529c743849e702ff9fd583cc534e5dd661738f2bd20ace872a2",
+      "sourceFrames": 420,
+      "localizedFrames": 420,
+      "initialSimulationMatches": true,
+      "reportSha256": "479f9596f68dec58d4e9426a7486f20721f646d711cbd2e0e24d38408e26ab99"
+    },
+    {
+      "id": "daisyatthemovies",
+      "title": "DAISY AT THE MOVIES",
+      "sourceSha256": "2cdd74f532e7c5d7d8a98390351950c13723f04005eab7c6019f20bf2c873179",
+      "localizedSha256": "f781539dfc5a97db0b4e2d5b1432b8fb247096b540bdd43a6f6abeb05c71009d",
+      "sourceFrames": 420,
+      "localizedFrames": 420,
+      "initialSimulationMatches": true,
+      "reportSha256": "c9fb07382165353f9a5d441ee2bd8ce1937467d7e99787c70f648367aae0563f"
+    },
+    {
+      "id": "daisysoddday",
+      "title": "DAISY'S ODD DAY",
+      "sourceSha256": "d2d1bdf112fcff187861980643cfe34ea710534c6724a1900184d403b44df175",
+      "localizedSha256": "fdb63aa7bde0941015332ce4891bf56294a451647190d46f1fa3db8036d00057",
+      "sourceFrames": 420,
+      "localizedFrames": 420,
+      "initialSimulationMatches": true,
+      "reportSha256": "6ec8bad5e9bf45094b147071986750661a7530bcd45714837c8d37e84c55f263"
+    },
+    {
+      "id": "daisywantsflowers",
+      "title": "DAISY WANTS FLOWERS",
+      "sourceSha256": "3b180429b35349aaebdd2ae949a8f9f86fe446964855f769c04df1d1b66c31c5",
+      "localizedSha256": "242e59680e1f63edff2902aa58cc466b014b1f5eedb955a8e44f30e9117387bc",
+      "sourceFrames": 420,
+      "localizedFrames": 420,
+      "initialSimulationMatches": true,
+      "reportSha256": "5d15eee3ea5c8c474b79419a5f42837d69d595d76d6c94219d04b7a84be6c288"
+    },
+    {
+      "id": "dgs2",
+      "title": "Daisy Goes Solo Part 2",
+      "sourceSha256": "e76f74ce1c45d6690faeb3763de415b23fd1a15d3cfea6239cef0690e1e426b1",
+      "localizedSha256": "fd15e5adc1c1fbb9f44005b2b9b6af9d3fb8f861ae684ca0efac2f86ed59606f",
+      "sourceFrames": 420,
+      "localizedFrames": 420,
+      "initialSimulationMatches": true,
+      "reportSha256": "f499cf03ff17ae994ec3ccfe6b6d01a1a80a6a7219ad86ed88fb85ac6c17be77"
+    },
+    {
+      "id": "diamond-mine-dizzy",
+      "title": "Diamond Mine Dizzy v2.06",
+      "sourceSha256": "14f4eff7170b999261e07ce8e1137c9c9cbeb99b4f84ea6fc23374d5ba854ce7",
+      "localizedSha256": "8bed7c979623b285863121d53545572ad7fbb2383d405709cb567a418b4cc7e0",
+      "sourceFrames": 420,
+      "localizedFrames": 420,
+      "initialSimulationMatches": true,
+      "reportSha256": "507e9f2586fc149f46123b54ee949b843cd58868a54b5c7bd895184e3e49f920"
+    },
+    {
+      "id": "dizzy-3-and-a-half-dizzyage-remake",
+      "title": "Into Magicland",
+      "sourceSha256": "9ef4d06eebb422259d2e59a418abb54065e17aa380b48b25174d6c4e639ba60c",
+      "localizedSha256": "28dd03cb31704796238bed42381580d26739a5806caf4e14c26294f73b5ed674",
+      "sourceFrames": 420,
+      "localizedFrames": 420,
+      "initialSimulationMatches": true,
+      "reportSha256": "2afb34bbb016664263226b39cba306dbb940b4fab83ccf97c81ec84f04a39468"
+    },
+    {
+      "id": "dizzy-and-the-emerald-eye",
+      "title": "Dizzy and the Emerald Eye",
+      "sourceSha256": "e31d233d76de9e03b01bd0943ab0f79cec9b3401b000f82ffcbc2131badef7ec",
+      "localizedSha256": "f0273fac91265817979a7ee90c7918428d8e00f3bcd5b3fd989842db0b4fc78d",
+      "sourceFrames": 420,
+      "localizedFrames": 420,
+      "initialSimulationMatches": true,
+      "reportSha256": "9e9ee95a2afe2613b3b83e9c9ab490faae88ca07ececf99efe121813f9660c23"
+    },
+    {
+      "id": "dizzy-and-the-harp-of-life",
+      "title": "Dizzy And The Harp Of Life",
+      "sourceSha256": "5f905a50de7609c61717754bed066cdd35031a4988a604523e82db8a6a3fb397",
+      "localizedSha256": "473d06e9982fda3d7ab7a3359b95bb11268e1a6c1fd3694f51d148a141f9e285",
+      "sourceFrames": 420,
+      "localizedFrames": 420,
+      "initialSimulationMatches": true,
+      "reportSha256": "d6492936f64962d9a6670e04f8db45871da7ee2337e0dd3f746928dd092a045d"
+    },
+    {
+      "id": "dizzy-and-the-jewel-thief",
+      "title": "DIZZY",
+      "sourceSha256": "4cc1fd4fbd8729525be6ad78eb0fa52ffc46bd3aa4e388508e334e2d732e511f",
+      "localizedSha256": "97a76ffa55d46596dce76bf4175c567b16006025d8804e176078b4b6216da119",
+      "sourceFrames": 420,
+      "localizedFrames": 420,
+      "initialSimulationMatches": true,
+      "reportSha256": "3860171a35244212f3740a2ad1493f39c886e926ad82c8bbaf05f1b88ab3a767"
+    },
+    {
+      "id": "dizzy-and-the-mushrooms-pie-original",
+      "title": "Dizzy And The Mushrooms Pie",
+      "sourceSha256": "05566ea053bf0465879142e29c5079363639217f05997a8a03a35e3aadb29860",
+      "localizedSha256": "80f9dae34ab8717b6883a4074c53f98799fe03c4d66aae49bc51ccddfc8c4482",
+      "sourceFrames": 420,
+      "localizedFrames": 420,
+      "initialSimulationMatches": true,
+      "reportSha256": "f149a5a50f06bf605e2c48d6baba6aa13628eaf8c0040072ef440af4867b868b"
+    },
+    {
+      "id": "dizzy-at-alfred-s-bank",
+      "title": "Dizzy At Alfred's Bank",
+      "sourceSha256": "53e134fe8664f897811667ac99b1c5bfbc658508109b00e6b70d93339c41a813",
+      "localizedSha256": "3cbaa5205f3cbcaf20565c1e0f2a0434d90139042a41f34bde745e6bdec51ae4",
+      "sourceFrames": 420,
+      "localizedFrames": 420,
+      "initialSimulationMatches": true,
+      "reportSha256": "6256303e53072f6dc0f4179a4327104e3774a27840c82d82c5ac62ac810dcd0e"
+    },
+    {
+      "id": "dizzy-below-the-ocean",
+      "title": "Dizzy Below The Ocean",
+      "sourceSha256": "af2b4d0ea493b347f6c51457076dd61fb30d7b8ca0d55ff8cfb9c43abec7bcf7",
+      "localizedSha256": "6be5965b85109e671c3672ecae6984b4e65dd14aeff1f889c7c0c69988a90887",
+      "sourceFrames": 420,
+      "localizedFrames": 420,
+      "initialSimulationMatches": true,
+      "reportSha256": "6cdb95d18628a871f2d1c0f82c3510cc668e27b7cceb885de6cbd13447f690b0"
+    },
+    {
+      "id": "dizzy-goes-to-borderland-part-1",
+      "title": "Dizzy Goes to Borderland",
+      "sourceSha256": "287012f7420707bbb0653cf2e37cda7d9b1fad291c3b7a8d41129bd494b61b3a",
+      "localizedSha256": "e1c34ffcf7baed11a3be1d2a75987c104c7e80028a858bc7d4f1124f7f8144cb",
+      "sourceFrames": 420,
+      "localizedFrames": 420,
+      "initialSimulationMatches": true,
+      "reportSha256": "81865d23882433160d47d7d8941c6a51388842adbdc687e1d08aaa0e1fc55e73"
+    },
+    {
+      "id": "dizzy-goes-to-monkey-island",
+      "title": "Dizzy Goes To Monkey Island",
+      "sourceSha256": "aea14d75b61e9e27b00d53f3e71e940b5d0739934c3372f7b46e3d2f04a0f5a6",
+      "localizedSha256": "ee14652afa82223e3c4e27e83f15a0dedb19a1d42a16b9266ab6e2e4a3d5ec80",
+      "sourceFrames": 420,
+      "localizedFrames": 420,
+      "initialSimulationMatches": true,
+      "reportSha256": "c063453ec6c0c63ce858ad6e95c9af13bf221476264b072ff7af8ea7815c70d4"
+    },
+    {
+      "id": "dizzy-in-borderland-part-2",
+      "title": "Dizzy in BORDERLAND",
+      "sourceSha256": "e05951f11ffc891c765588059b662b542b917687b1ff523ab83ab644a454efc2",
+      "localizedSha256": "228612560f1eb0970e6cacb4763067c5d4e293cbc55c5b2ed580aa73cd60a2fd",
+      "sourceFrames": 420,
+      "localizedFrames": 420,
+      "initialSimulationMatches": true,
+      "reportSha256": "494a46c6fef79d55b988ab3edcc46bb25438104ed785442b95d8f3833b996d0e"
+    },
+    {
+      "id": "dizzy-legends-ch-1-the-lord-of-darkness",
+      "title": "Dizzy Legends: The Lord of Darkness. Chapter 1: The Lord of Darkness (v1.02)",
+      "sourceSha256": "84f727af4d8f2a6956f3671de9ba91c03a575b1ec3ecc290a0ef18e504653ac4",
+      "localizedSha256": "fc47ddf114da04c47d19313030cac2b4e8726ea2abeeaa441b6e7f079e8e7957",
+      "sourceFrames": 420,
+      "localizedFrames": 420,
+      "initialSimulationMatches": true,
+      "reportSha256": "480f8290c4b99f62df27a2e0de315a81d73be936df1b2478b20ae1fd9cd29dbd"
+    },
+    {
+      "id": "dizzy-legends-ch-2-the-curse-of-the-mystics",
+      "title": "Dizzy Legends Chapter 2: Curse of The Mystics (v1.04)",
+      "sourceSha256": "9667579272c43de6e13568d94fed9f5ea6e494a54ddc90d7d527b7c23e330e83",
+      "localizedSha256": "6614bbe86a1714ac182333a1c7bf93015ffa7d093f8c24af1cd8903c7b21542e",
+      "sourceFrames": 420,
+      "localizedFrames": 420,
+      "initialSimulationMatches": true,
+      "reportSha256": "a831a91e4e82a5c74f8d9a6576cf6b732aa158c92b153f9e9c20e8294bb15cf6"
+    },
+    {
+      "id": "dizzy-prince-of-the-yolkfolk-dizzyage-remake",
+      "title": "Dizzy Prince of the Yolkfolk",
+      "sourceSha256": "c31c1d6a06d90d00a90426c850d062f57d1170d9f076c31420bbe5df189da5ca",
+      "localizedSha256": "67263c73a2a8b62eb04d4b369679714f246b9f2dd0a4602c067027c4a249144f",
+      "sourceFrames": 420,
+      "localizedFrames": 420,
+      "initialSimulationMatches": true,
+      "reportSha256": "deed108f0d64f6da3123f2d0cfb831eb75ecf4043348b203aee96d4cddfd359c"
+    },
+    {
+      "id": "dizzy-s-amazing-dream",
+      "title": "DizzyAGE Default Template",
+      "sourceSha256": "dbfc943cb3d322622396fe171186958261fb7f389fbaf775ded0b1e4291ba4c7",
+      "localizedSha256": "3d50480239ea729cb497215889d72591911dcad9952a43167a049afc911b491f",
+      "sourceFrames": 420,
+      "localizedFrames": 420,
+      "initialSimulationMatches": true,
+      "reportSha256": "b9945c5e56f50f6a8d560ad623c1779efd9da4c223237dbef452d544205f919a"
+    },
+    {
+      "id": "dizzy-s-dream-home",
+      "title": "Dizzy's Dream Home",
+      "sourceSha256": "1579d7d2bd91c0ff37a83d4e617b869fb9a151398aaeec3d806726c46d92d1ac",
+      "localizedSha256": "effbf535f484383132de69615dad393c1a1bf3e8a4fbdec70d10d74081c877d7",
+      "sourceFrames": 420,
+      "localizedFrames": 420,
+      "initialSimulationMatches": true,
+      "reportSha256": "b24f7f9ea4b7133d9f2fa7ce70f5be9b25d3d5fad29583c142eee502d26e53c2"
+    },
+    {
+      "id": "dizzy-s-return-to-bago-bago-island",
+      "title": "Dizzy's Return To Bago Bago Island",
+      "sourceSha256": "b1f9ba5967d0d09a06aa8300f16d9df980dfda3abc816ea42f9cc0370c9a7f4d",
+      "localizedSha256": "c0de128749f7b50f02613af3fea8c0f3c4f9a339b3a016c6d9bf08b31b875d10",
+      "sourceFrames": 420,
+      "localizedFrames": 420,
+      "initialSimulationMatches": true,
+      "reportSha256": "48e6701373d0bc55295f488ab4474094567f2887e71dcc2f221611b43fb5acf6"
+    },
+    {
+      "id": "dizzy-the-ultimate-cartoon-adventure-dizzyage-remake",
+      "title": "Dizzy: The Ultimate Cartoon Adventure",
+      "sourceSha256": "d5bb76545b8243e6f3929ce3831eff2a830eadbec7077f04742e9edb466e1749",
+      "localizedSha256": "1aa37699037ce1bdfdcc4f199abad12344cf0f23324aec9066dcfbaf7389235e",
+      "sourceFrames": 420,
+      "localizedFrames": 420,
+      "initialSimulationMatches": true,
+      "reportSha256": "b0d95c1c7330a9e93a598c956d10653624f5ae1d5e897174e4399a46ea7a4697"
+    },
+    {
+      "id": "dizzy-who-into-the-tardis-dizzyage-demo",
+      "title": "DizzyWHO: Into the Tardis",
+      "sourceSha256": "1eaeb51be9878ce93656e2c93d881fc481139453e44f884406a909e2505760f2",
+      "localizedSha256": "d116fa52b4c36677ae2b3fef027279aaf06d59627c3958f515f4ba72273e0a4a",
+      "sourceFrames": 420,
+      "localizedFrames": 420,
+      "initialSimulationMatches": true,
+      "reportSha256": "0374a95573e322f72a7f9fa19f306c8abaceb50c8bbcff2f122d3caef9113ee1"
+    },
+    {
+      "id": "dizzy-z",
+      "title": "Dizzy Z",
+      "sourceSha256": "f9738fe95e59f13ada90ad20b08d444e8d02e0964f566bb3b02565266c09ff50",
+      "localizedSha256": "1570203339fc712252364a11ae477b099cf98a5ab938a588a630f838ddef53c3",
+      "sourceFrames": 420,
+      "localizedFrames": 420,
+      "initialSimulationMatches": true,
+      "reportSha256": "4bd5ab263ebaa785d6280ac05e8b8c080775d810e4948536ec0d1a75bf104a18"
+    },
+    {
+      "id": "dizzy_and_a_half",
+      "title": "Dizzy and a half",
+      "sourceSha256": "92ed5ea4f3a9ca1a497b04f76a9a2d203d2db890aa19e231b382429ba711358d",
+      "localizedSha256": "24b23588db09e6425572ea923fe2467cf97ae85332db110eb9c5c2815c997bc1",
+      "sourceFrames": 420,
+      "localizedFrames": 420,
+      "initialSimulationMatches": true,
+      "reportSha256": "2446f1c229d0efd832da540192976199e219ba2d17da205793b353600350b2a7"
+    },
+    {
+      "id": "dizzygoestohollywood_grandad_",
+      "title": "Dizzy Goes To Hollywood",
+      "sourceSha256": "3d65705159ff1ff4e0edb160e8b4cd3372b2ac1abe4f929191e5637ffd132138",
+      "localizedSha256": "721e34447f39049ee34c0bc8eed9a87d8a30fc91eccf596978d23e9465448396",
+      "sourceFrames": 420,
+      "localizedFrames": 420,
+      "initialSimulationMatches": true,
+      "reportSha256": "5057ef74075e099f6a091762710b57c6a1eb5a01b511253a107d8615d892e936"
+    },
+    {
+      "id": "dizzyinbagobagoisland",
+      "title": "Dizzy In BagoBago Island",
+      "sourceSha256": "8a4d8d88d767000280b6881402129e70d18a5f4baa8edaabfdc615b0a88517ec",
+      "localizedSha256": "16424b31aa329b41403a30b5092b087bca9d25cb93202f49a12316f4c8c145a8",
+      "sourceFrames": 420,
+      "localizedFrames": 420,
+      "initialSimulationMatches": true,
+      "reportSha256": "2fb46f25b233fe32cb6c0139f7dc7b90ea90d1663481326d8e80916da5e5bc37"
+    },
+    {
+      "id": "dizzyschallenge",
+      "title": "DIZZY'S CHALLENGE",
+      "sourceSha256": "8bed87aa43a1312635ad8d1d4ca05bf66e9bccb4a1c073f09a71b36fdcded9b5",
+      "localizedSha256": "2c38374c6250dabe54c3c2915391f61fbad7088e102076e3ac146bf4718939d6",
+      "sourceFrames": 420,
+      "localizedFrames": 420,
+      "initialSimulationMatches": true,
+      "reportSha256": "6948f83e4a8e3ae8ded547c1f63c7c04dad6281706bd0abe3a06edf11a120340"
+    },
+    {
+      "id": "dizzyssearchfordozy",
+      "title": "Dizzy's Search For Dozy",
+      "sourceSha256": "b20936db531f5737c4ca62d67c5b3b5e51ffa4a9623e4a889bce769b7813e832",
+      "localizedSha256": "29c5db48c0acca932ff7541af79763b93dcee8dff5b1a922584ada1d529f4b04",
+      "sourceFrames": 420,
+      "localizedFrames": 420,
+      "initialSimulationMatches": true,
+      "reportSha256": "d4a8bf9a015133bae52a8a62c2e25c4ca0a4418cc3eba19c6e34a3674a28174b"
+    },
+    {
+      "id": "don-t-panic-dizzy",
+      "title": "DON'T PANIC DIZZY!",
+      "sourceSha256": "704a2ad26721aeae92b7cbb86b0b2e6a6e141cc51b4eb4054add0c603d0ae119",
+      "localizedSha256": "3cd86378a06a4fe5ecfd348a26d11efc46739115e9860e856c10868e4c776dff",
+      "sourceFrames": 420,
+      "localizedFrames": 420,
+      "initialSimulationMatches": true,
+      "reportSha256": "4add0b44bda12877c90564f1cefcd63eed0f53fd8efd100ae372fdc169ecb0a7"
+    },
+    {
+      "id": "dragon-valley-dizzy",
+      "title": "DRAGON VALLEY DIZZY",
+      "sourceSha256": "408905141d98c7556ae9e618447988e88406fd00cafa65d85c5da7f6ae687b7b",
+      "localizedSha256": "327fa455cb372167a1768ab863c2da36fb6abc7c92c48cb05b9881c7d2b4af3b",
+      "sourceFrames": 420,
+      "localizedFrames": 420,
+      "initialSimulationMatches": true,
+      "reportSha256": "0c2bdc855be6ec19ed3f9880202a11df423be54789030cc70ae2e658c8bb0bc1"
+    },
+    {
+      "id": "dream-world-dizzy",
+      "title": "Dreamworld Dizzy v1.3",
+      "sourceSha256": "eb2b1f5f5ce814e42f301e7f92cfeff0d6203dade0fa831571eefa5d15661d8e",
+      "localizedSha256": "b5d2bfb1b72566ab108db2ffc47a58bab46cbac1f68d1aba6314cc0a32480ec5",
+      "sourceFrames": 420,
+      "localizedFrames": 420,
+      "initialSimulationMatches": true,
+      "reportSha256": "a999712a37e75e2cf1d2d588872c4bca433ef75c9a169597fa6515ac735a2789"
+    },
+    {
+      "id": "dylan-s-dopey-dream",
+      "title": "DYLAN'S DOPEY DREAM",
+      "sourceSha256": "d39e48c16c9c6489cb892091e40ffe66421eb73e0ab2eca9930dd818d84b4612",
+      "localizedSha256": "7cd572dfc846ab970ed108793f96c5228482110899b33d747eb111a9dbc2698d",
+      "sourceFrames": 420,
+      "localizedFrames": 420,
+      "initialSimulationMatches": true,
+      "reportSha256": "fce14446626c1f83fd11a37eff169e825096e3dd907cb848ea74379f7cda9fc6"
+    },
+    {
+      "id": "enchanting_day_dizzy",
+      "title": "ENCHANTING DAY DIZZY",
+      "sourceSha256": "9b94eba58ee77525128730e74c441c694d63f142a7c8bf3da09129f78e31ea2f",
+      "localizedSha256": "f9d764e8f869278429877a6175fd40f7fd3362bc26a47e6193278ada81fd6176",
+      "sourceFrames": 420,
+      "localizedFrames": 420,
+      "initialSimulationMatches": true,
+      "reportSha256": "86f2fe68f7b02e109806f0f2eae744bf37ce8f8e356af950a0bdc1d6fecf53c1"
+    },
+    {
+      "id": "enlightening_times_dizzy",
+      "title": "ENLIGHTENING TIMES of DIZZY JUNIOR",
+      "sourceSha256": "12a0176e30784073cd556487db40c9095f2f933780700b37d59fec231e09ae5a",
+      "localizedSha256": "1cb4dffa9f5316d28566933386425e9da2497ce3cb771b08ad900415d7b207dc",
+      "sourceFrames": 420,
+      "localizedFrames": 420,
+      "initialSimulationMatches": true,
+      "reportSha256": "e902359711b99f2c15bcbe84d74ed2649626da1b741cf9debaf78b7f9ddbaec2"
+    },
+    {
+      "id": "excalibur-dizzy",
+      "title": "Excalibur DIZZY",
+      "sourceSha256": "d3d53b4843334076c9bb4f60190148431bf89e2ea058f5869ffb6e0657d01214",
+      "localizedSha256": "f2325718414eab918c33a4d9e7f834094bf2d858cda16dcca1719ec2241c4a30",
+      "sourceFrames": 420,
+      "localizedFrames": 420,
+      "initialSimulationMatches": true,
+      "reportSha256": "fe599dc5eaae57ec13abe49cfb876577f3a97ec447d63190137eeb4320f1788d"
+    },
+    {
+      "id": "fantasy-world-daisy",
+      "title": "Fantasy World Daisy",
+      "sourceSha256": "e7f0ec7dcfde0a75c7596d698fca73650c65b12b7ed5e056ec5b2fe492b904a2",
+      "localizedSha256": "6d2ba91ea6c9c8309c8eba2cf927e9409fcd8809de1293da555689ce840758b0",
+      "sourceFrames": 420,
+      "localizedFrames": 420,
+      "initialSimulationMatches": true,
+      "reportSha256": "a53149635c4340d0852d4b2bf87d0ab129955d624c1b764e003759df69df07e2"
+    },
+    {
+      "id": "fantasy-world-dizzy-dizzyage-remake",
+      "title": "Fantasy World Dizzy",
+      "sourceSha256": "7e059440fb8ed0bdf312426ea3ce0a41bac3482faa98e425a036a1a94602d558",
+      "localizedSha256": "bb2884c032d563b87a435366a317a62ed0740c84553919df34b0de42bebaed07",
+      "sourceFrames": 420,
+      "localizedFrames": 420,
+      "initialSimulationMatches": true,
+      "reportSha256": "f6673cc21e84f13880a0eba353ca822888e5915c737937b3e9b5907da35c56d6"
+    },
+    {
+      "id": "father-diz",
+      "title": "Father Diz",
+      "sourceSha256": "a69dda3f4ec1c9c8bd498b06888e927fcb6735fc3fcacf3240f69e5aa51397d1",
+      "localizedSha256": "9edc0dabfeaa21405f267182eef7d3fb574ea80203895c55d10c9d2f29de4707",
+      "sourceFrames": 420,
+      "localizedFrames": 420,
+      "initialSimulationMatches": true,
+      "reportSha256": "421ee47e915e08571ab4c2fb21038f8b4b59017f9f4bcc09f5b37bca27d74164"
+    },
+    {
+      "id": "feverbound-dizzy",
+      "title": "FEVERBOUND DIZZY",
+      "sourceSha256": "10f061076b719a6a9a9a202b1ae2c1324b12c1e7791dfe0139c4c53cdb2c3e6e",
+      "localizedSha256": "bf7b48efcea343210257db6d6d16e3303615765766d8184ceae08071d6ed3e04",
+      "sourceFrames": 420,
+      "localizedFrames": 420,
+      "initialSimulationMatches": true,
+      "reportSha256": "aa7238c0c9e60069a9dcc7cca415b4c8df4c937764317210ef67f3430b908c78"
+    },
+    {
+      "id": "ghastly-getaway-dizzy-original",
+      "title": "Ghastly Getaway Dizzy",
+      "sourceSha256": "bfcc69aaa5bebff208872dc4a7c125a5494088159ed13c2bbaddb21bf4ba460f",
+      "localizedSha256": "7e06b00510afb9fe3e8a8a79fefcdf22a50b2dbd4dca12327b3b6e63ebb1ff3a",
+      "sourceFrames": 420,
+      "localizedFrames": 420,
+      "initialSimulationMatches": true,
+      "reportSha256": "7a6dee6a0d4b262dd0ad1cee5f3149b011bc7700a67638f755694ab3aac96c7a"
+    },
+    {
+      "id": "grimm-dizzy",
+      "title": "Grim Dizzy",
+      "sourceSha256": "609369794d23abd3a8dc059408ec5a98dfd68db24ea96dbb90622b227e3a6733",
+      "localizedSha256": "ec89ef65c4840dbf58a3ec7f1d4cb1d670f27e88de8040d42aae8506ebfe864e",
+      "sourceFrames": 420,
+      "localizedFrames": 420,
+      "initialSimulationMatches": true,
+      "reportSha256": "89e0f6fbabf04be77d44e08c9c218d38c54f101867961b9b90d9d589089b5e47"
+    },
+    {
+      "id": "groggisland-folder",
+      "title": "Grogg Island Dizzy",
+      "sourceSha256": "7821a9b4294a487ef80e6fbfe3171dbdf311e2473f9b8086dfe56b4a961d648b",
+      "localizedSha256": "0004e1fa66569fe3b7db9a93802226a61d53ed8558f072081f4410c9882b02c2",
+      "sourceFrames": 420,
+      "localizedFrames": 420,
+      "initialSimulationMatches": true,
+      "reportSha256": "2a8f69b00c475bcce5035fec92733b4c01b162557e17b4556a29a677c1c1c0e7"
+    },
+    {
+      "id": "groggisland",
+      "title": "Grogg Island Dizzy",
+      "sourceSha256": "c1fd15a959027d71a9e8c065dccfd7a940d3fb8a429e0131b0108944da86c286",
+      "localizedSha256": "5d30ed76acd6454652d430f2e6e73297e4c25645e9aa953a96e246569b20cfba",
+      "sourceFrames": 420,
+      "localizedFrames": 420,
+      "initialSimulationMatches": true,
+      "reportSha256": "def1c8fbb4d29a6e6017944016809aedbee76dc4df4c421ff7e945147eded25b"
+    },
+    {
+      "id": "heartland",
+      "title": "Heart-land Dizzy",
+      "sourceSha256": "bab34a2fc1f3d679fcf23f42ec8a61263736eeb5c3a31097d2245573ab5156d0",
+      "localizedSha256": "f8423c44a4ee15772a86ee93d7222bcdaf08153193cde0bd3814f0174860118d",
+      "sourceFrames": 420,
+      "localizedFrames": 420,
+      "initialSimulationMatches": true,
+      "reportSha256": "2c28a07d7eafb9ccdbb533cb090e6cf66955adbc430d0246a570beee535a8428"
+    },
+    {
+      "id": "hideseek",
+      "title": "Hide & Seek Dizzy",
+      "sourceSha256": "a2c3b030c1fec52ad4b4137d45d348ba5ec55a5f7e927c4ca4e4e84dbb7d9705",
+      "localizedSha256": "48a2e7713650f3e77c6d4ef7cdcd0950411a63c8bc1af41ff6c8c514be4852b8",
+      "sourceFrames": 420,
+      "localizedFrames": 420,
+      "initialSimulationMatches": true,
+      "reportSha256": "2181f2f7b095bfdf3cc1802599e0f31b9230725e9cbabbc748f859d478195eb3"
+    },
+    {
+      "id": "hourglass-dizzy",
+      "title": "HOURGLASS DIZZY",
+      "sourceSha256": "6b9f88f41fb0afab36a9f25b98b2c5e39fba3badac04e45278844ebaa0247a93",
+      "localizedSha256": "a215acb4015f5d175ec974c79bf01dff54e8d6d32368afea18db707ce27fc84d",
+      "sourceFrames": 420,
+      "localizedFrames": 420,
+      "initialSimulationMatches": true,
+      "reportSha256": "d1a6cd28d859bb87ba0a776c0a68d803eaf929ac1b6f9d3bcbd9b5210c237fa9"
+    },
+    {
+      "id": "illusionislanddizzy",
+      "title": "Illusion Island Dizzy v1.15",
+      "sourceSha256": "c4ae913b779bdf4af8c64da593d75777f9333a69eda050a6f35ae670e4384942",
+      "localizedSha256": "0edacd0de0960f2314e865107a750c657710cf2f188313626007a9af197a9139",
+      "sourceFrames": 420,
+      "localizedFrames": 420,
+      "initialSimulationMatches": true,
+      "reportSha256": "10ad5eaa18974dd949b760c3ff77da790bc69027c911d19df0764b2469878535"
+    },
+    {
+      "id": "iron_tower_dizzy",
+      "title": "Iron Tower Dizzy",
+      "sourceSha256": "14644f0b0a5dbf5cc02a7df53915995d89192f555c28585625f01b8bccd107dd",
+      "localizedSha256": "7bdf2e7245b880f1cb51df2542dcd6a2c07b9552328a5831596892b8c959c1b2",
+      "sourceFrames": 420,
+      "localizedFrames": 420,
+      "initialSimulationMatches": true,
+      "reportSha256": "76392e6fa5840b127c496f5322c1fd29cc6b2ce02849c8362f49084e70f27e71"
+    },
+    {
+      "id": "knightmare-dizzy",
+      "title": "Knightmare Dizzy",
+      "sourceSha256": "967392d79c3106e166e69a3d5ae894b0351b19068be45d1f33f7829942b8132c",
+      "localizedSha256": "0ed5e85a243290f55a6c08cca365802c40133c40da44ba50090916587f9fa9dc",
+      "sourceFrames": 420,
+      "localizedFrames": 420,
+      "initialSimulationMatches": true,
+      "reportSha256": "e74e7c68d13c97efbdb008f5ffa1676c33a60cccf75fa949a85147d803cb19cd"
+    },
+    {
+      "id": "ko-tapu-dizzy",
+      "title": "KO TAPU DIZZY",
+      "sourceSha256": "f26257f7b6fa141b03a3758cd3e02c1cb663aa74901b905a6e348f48a2de6082",
+      "localizedSha256": "00304c869885005703c6cf0f70fe3e7fdae90c939eacad31b7edc54869dff6e8",
+      "sourceFrames": 420,
+      "localizedFrames": 420,
+      "initialSimulationMatches": true,
+      "reportSha256": "7224e21679aec85a91ce6d82df15fad43412e74c4ca781a5625c1d0a35f65394"
+    },
+    {
+      "id": "legend-of-daisy-a-diz-to-the-past-demo",
+      "title": "LEGEND OF DAISY",
+      "sourceSha256": "1bf6937f8ccdcdb2230440b9adada7177188614a6b0bcd8da45ba599c1a97823",
+      "localizedSha256": "805a54ad1d99c41d5882f45fb303c05450e36f93b891288d3d5c4bcc35358b91",
+      "sourceFrames": 420,
+      "localizedFrames": 420,
+      "initialSimulationMatches": true,
+      "reportSha256": "c0502dc58100a705673aa4cd5969fbfc76eb4a30f6216c9798143a7808083344"
+    },
+    {
+      "id": "log-cabin-dizzy-original",
+      "title": "Log Cabin Dizzy v1.0",
+      "sourceSha256": "2d5360d89ad214544c45dc41dc951baec6037adf39618d5771563dab8038cb99",
+      "localizedSha256": "85dae68dff12a772a423384e0d27c781c53b851f78c5bae836e4757deb902e9c",
+      "sourceFrames": 420,
+      "localizedFrames": 420,
+      "initialSimulationMatches": true,
+      "reportSha256": "53df363fd1eba65cfcafecffb772e7b87a9ac3eb0b1145f59efc2fa29ad6b21b"
+    },
+    {
+      "id": "lost-woods-dizzy-dizzyage-remake",
+      "title": "Lost Woods Dizzy Remake",
+      "sourceSha256": "f4a1fe86fb2763ec33867eed9ff92872a27079da3d304e17b2d06cde76c45a1b",
+      "localizedSha256": "66cb8e16f829d535f29011d649c74b5b204c84c89e1a573d0e47c0c48f1a7646",
+      "sourceFrames": 420,
+      "localizedFrames": 420,
+      "initialSimulationMatches": true,
+      "reportSha256": "bddb19dabea65161059ac232baa34a29f430a84cf87df080d224892451a6832b"
+    },
+    {
+      "id": "losttemple",
+      "title": "LOST TEMPLE DIZZY",
+      "sourceSha256": "0a7542319e64b2b9af5fad2bba449615605c56766af8807f2768e8b759c2e59e",
+      "localizedSha256": "5105caf07e53c43bf13f880dea7d1f3ed1d4a4007c2d0d62ae37b2b6e28e259c",
+      "sourceFrames": 420,
+      "localizedFrames": 420,
+      "initialSimulationMatches": true,
+      "reportSha256": "98bcaf3f343bf0d4104d1baf592b51c9945a77f91d165148b08e6fc0335ccf0f"
+    },
+    {
+      "id": "magic-star-dizzy",
+      "title": "Magic Star Dizzy v1.28",
+      "sourceSha256": "d66c7ce00d2d1e313380c96cd30a66ba99a50348959ea5e9f5c5b67d213583ee",
+      "localizedSha256": "a861d0ddf903567960faa06af331453097af0524a4d69f45f445b48fce477ac9",
+      "sourceFrames": 420,
+      "localizedFrames": 420,
+      "initialSimulationMatches": true,
+      "reportSha256": "a6616c488b72b76355ee4e37dd851bd1d9aa6a21624fcd6b1cfcd64db111044e"
+    },
+    {
+      "id": "magicland-dizzy-dizzyage-remake",
+      "title": "Magicland Dizzy",
+      "sourceSha256": "536f14a2edb70c91f5d3f7cf07f5e07777406393b9b577ca6345915e930f2bc9",
+      "localizedSha256": "18064f633536b192b4afb772f06dcf812c97a2199ba62b69d855061ceebe7e73",
+      "sourceFrames": 420,
+      "localizedFrames": 420,
+      "initialSimulationMatches": true,
+      "reportSha256": "48b1f89aac9fb38a17f498ef5c5b74957351b9abe17fa0b4071175ca06e8796a"
+    },
+    {
+      "id": "mushroom-kingdom-dizzy",
+      "title": "Mushroom Kingdom Dizzy",
+      "sourceSha256": "a85aa4fed5e23d890abbd72b9ac41be2eab90425573ffb69b62107d1e6afacaf",
+      "localizedSha256": "a6a783916c1887b7d045d34a44f0c708083a6b5fd866cfe10a729c1917abbee9",
+      "sourceFrames": 420,
+      "localizedFrames": 420,
+      "initialSimulationMatches": true,
+      "reportSha256": "49572773d2140f154e524228d5071b19232a1b565d33358dd9f3844f7132ec55"
+    },
+    {
+      "id": "mysterious-realm-dizzy",
+      "title": "Mysterious Realm Dizzy",
+      "sourceSha256": "a94d0391dc6101d0e1c7c72020b294de4ec4357179f14f40a900f03fc89ef377",
+      "localizedSha256": "9f0244cb09801da0a91085f39b8d042365fadb9454708b40f212d0b632f8e134",
+      "sourceFrames": 420,
+      "localizedFrames": 420,
+      "initialSimulationMatches": true,
+      "reportSha256": "6d083b8b59007ca9762a831dbbe259e5c7da157b7e627069c872caf94a94fabc"
+    },
+    {
+      "id": "mystic_forest",
+      "title": "Mystic Forest Dizzy v1.02",
+      "sourceSha256": "999b41c3be34814db00a1c9b90fe634c7d9047b2e216f388851edbf4cb299384",
+      "localizedSha256": "7eba4a84089c724585fe76e8f26a620380a14d34745e982b1aaafb265c8a9fc1",
+      "sourceFrames": 420,
+      "localizedFrames": 420,
+      "initialSimulationMatches": true,
+      "reportSha256": "439b76fcc89fde12841ec93e464dda79518f5c98c60a44128f6b665b758ed1d5"
+    },
+    {
+      "id": "next-generation-dizzy",
+      "title": "NEXT GENERATION DIZZY",
+      "sourceSha256": "355cdabf80f48f89689ff341afb5456193b0c1df07d453484c1361ca841e29bf",
+      "localizedSha256": "5ed25b7ba9ddcb6c1d6642c64365b06e866aaebdd91b67e8044338de0f4e638b",
+      "sourceFrames": 420,
+      "localizedFrames": 420,
+      "initialSimulationMatches": true,
+      "reportSha256": "d8ed5f1ca680ca45dd5fa7a619b2d5b2b87468b2340ea066bac1838284b36ade"
+    },
+    {
+      "id": "oops",
+      "title": "DIZZY-OOPS!",
+      "sourceSha256": "ed26890b34cbe799ec7a34e390c4a3753989367ed3d1ef0afdefdf98093266aa",
+      "localizedSha256": "b6710acc1f95beaac337ab00c25e8ab7f8e998e3d306724a279758e814816b53",
+      "sourceFrames": 420,
+      "localizedFrames": 420,
+      "initialSimulationMatches": true,
+      "reportSha256": "0025c1d027810c90126fe1cc28e913a6b43b81eacf6999b305f021dd3154f540"
+    },
+    {
+      "id": "pirate_life_dizzy",
+      "title": "PIRATE'S LIFE DIZZY v1.06",
+      "sourceSha256": "188efa8a7b98409df4b3b8580a239591e2c898910f80a8dce6c3e6655b0e341c",
+      "localizedSha256": "ff533e83a4a546b0b22becff4d56a178e985afe161a902f4faa002aad6bf915d",
+      "sourceFrames": 420,
+      "localizedFrames": 420,
+      "initialSimulationMatches": true,
+      "reportSha256": "a34ed2bb79057a6028a3b3d498b3a15642f11bc0da05fca6b5a8f642d416ec1a"
+    },
+    {
+      "id": "rail-road-dizzy",
+      "title": "Rail Road Dizzy v1.20",
+      "sourceSha256": "10a6437054465f4b50f6f7bd12530091c192868d2327ae2a61a49cd79df14d80",
+      "localizedSha256": "dbe54cad070d66f0d14c1ae8314218d5eb7deaf9b227401af99b6303dd2d088f",
+      "sourceFrames": 420,
+      "localizedFrames": 420,
+      "initialSimulationMatches": true,
+      "reportSha256": "026f9e974ae0f778e3dedd24ef460e6a7ccf652a13c0454059e2ae851a2a7685"
+    },
+    {
+      "id": "sacred-world-dizzy",
+      "title": "SACRED WORLD DIZZY",
+      "sourceSha256": "d6c5220a8b09828aec1733f43a52e29cc3f5b37d8ccfe70790d49232b5e4f92e",
+      "localizedSha256": "89f5834c213cc0bcc510cca0ddace348ad6b530969c4d42f0e6bff50bdfc2519",
+      "sourceFrames": 420,
+      "localizedFrames": 420,
+      "initialSimulationMatches": true,
+      "reportSha256": "6be8d0190fe1fe8d15f7406bc52190b81cc3d29bd2a2f231dab9be8d5ad999e0"
+    },
+    {
+      "id": "scrambled-egg-dizzy",
+      "title": "scrambled Egg Dizzy",
+      "sourceSha256": "b03fb29cb318f9333e93f9964bdb639c31d742dd509e3767ac03c395b5c28bf9",
+      "localizedSha256": "c87e9234a91acecedaffb01cecd3c675ec176d775b400024c7b59c1ba85200c2",
+      "sourceFrames": 420,
+      "localizedFrames": 420,
+      "initialSimulationMatches": true,
+      "reportSha256": "e253310f76eff171bd9c664e8398da45333cb833d401ce3e406f296bc21a3518"
+    },
+    {
+      "id": "spellbound-dizzy-lite-dizzyage-remake",
+      "title": "Spellbound Dizzy Lite",
+      "sourceSha256": "2054d9b6ba1b51bc5902e3c0dec789984f1b3b01a9849d9872399fa1225b482f",
+      "localizedSha256": "c8a1ae592c3906013dde46ba969db30a35ea4c6a6157adb9480796d00ef7fe6d",
+      "sourceFrames": 420,
+      "localizedFrames": 420,
+      "initialSimulationMatches": true,
+      "reportSha256": "9d225851225e999887034e6760f6a7264b2e25f3010a97039e98b854a2c47edf"
+    },
+    {
+      "id": "splintered-realms-dizzy-demo",
+      "title": "Splintered Realms Dizzy",
+      "sourceSha256": "8ab30fd92d34900225edefe384aec33412ca67b73be0c0f9d4d75302998d506f",
+      "localizedSha256": "1b2351fa2b80a3de05b4caf38c745c1483e4309e13d3fc9b00271e4f99c2dcb2",
+      "sourceFrames": 420,
+      "localizedFrames": 420,
+      "initialSimulationMatches": true,
+      "reportSha256": "84db7d2314ae8f7c71b08ad1c571d7690da21ba9504decf3c5c722aee38102ca"
+    },
+    {
+      "id": "starship-dizzy",
+      "title": "Starship Dizzy",
+      "sourceSha256": "c0ba296b7d53a40bb4d68de3c9839d17df58257097d5ef948121e05f3b20e48d",
+      "localizedSha256": "f380e01f745a45d89486ee2a1a0109cd3fb1fa5857939e63b5f6a14a7bb83ad9",
+      "sourceFrames": 420,
+      "localizedFrames": 420,
+      "initialSimulationMatches": true,
+      "reportSha256": "47bd1d41f38615cb97286fd59e8082f524dc71cf437c1224e2f4e824bfa2fa81"
+    },
+    {
+      "id": "summer-blast-dizzy",
+      "title": "Summer Blast Dizzy",
+      "sourceSha256": "1caed153adf7b84867f0e1e83ec228f4ebdf9e71f1d6df03a846f2d2db98ba91",
+      "localizedSha256": "ce319917c3263a52e9afaca59c46e0851b0a878057ef453c22f4d75ad412c276",
+      "sourceFrames": 420,
+      "localizedFrames": 420,
+      "initialSimulationMatches": true,
+      "reportSha256": "b41ea5552b39fe075289d2ec18252fa05828e14aaf8f69bc3145ada28327ba37"
+    },
+    {
+      "id": "sunken-castle-dizzy",
+      "title": "SUNKEN CASTLE DIZZY",
+      "sourceSha256": "84cf443061f9c5929f8ba911e33dd64da717bab653c631beb0bc565e02ee2cb2",
+      "localizedSha256": "84ab4f64e86d315528cfb9792911a61d5d921806fea00207109745a757e9376c",
+      "sourceFrames": 420,
+      "localizedFrames": 420,
+      "initialSimulationMatches": true,
+      "reportSha256": "91a07642a4480c73f882d17dfee2a3abb58d22875c5bce9d9b6df52d520eeca9"
+    },
+    {
+      "id": "swampland-dizzy",
+      "title": "SWAMPLAND DIZZY",
+      "sourceSha256": "fce4914423ed5a0ffa9af9e962fdc04ef6b53c3d739e6bd3d9dbf1b224cdaec8",
+      "localizedSha256": "b3bef0f799d1c751c779910614b7598027da12db76221b848906ff4bbc738249",
+      "sourceFrames": 420,
+      "localizedFrames": 420,
+      "initialSimulationMatches": true,
+      "reportSha256": "ecc193ffb872ad9c2cfbf30d99a89705176ecacbdfc645ac61e48d3aa5d66b62"
+    },
+    {
+      "id": "the-evil-wizard-zaks",
+      "title": "The Evil Wizard Zaks",
+      "sourceSha256": "7d0db6db7f14ede4c0dfbb48532c52707acbb444f61494c60b96c6d1499d549b",
+      "localizedSha256": "ca71b7e5a1bcbc16aa8d07e6a9408831ca72231ff9c49c2c2b3a33aa9cfd42c5",
+      "sourceFrames": 420,
+      "localizedFrames": 420,
+      "initialSimulationMatches": true,
+      "reportSha256": "49897792de9d94f0d793b6fd3582f517e5180c27088476157a9e6bd587b80612"
+    },
+    {
+      "id": "thesisterhood",
+      "title": "The Sisterhood",
+      "sourceSha256": "a46695e31bf95f0233cd08795395ccaa10f123815bf97cecee4e23bb7ad39280",
+      "localizedSha256": "ca01acf795940d67190410ef45e92db979025545b739e97f092d331f038dd479",
+      "sourceFrames": 420,
+      "localizedFrames": 420,
+      "initialSimulationMatches": true,
+      "reportSha256": "88a7fffbde652134ea38ddf4da84faa34f63742216daeca395f5777fa9f1d635"
+    },
+    {
+      "id": "time_travel",
+      "title": "Time Travel Dizzy Demo",
+      "sourceSha256": "2324da4d9654b0663af9d7af4241b5f22d0776350a6e18a7a24e124d954e3f4f",
+      "localizedSha256": "48ceda941e39b0592b4ef4d6c5b94f7a5ab341c02a67f709299f51e28be05e12",
+      "sourceFrames": 420,
+      "localizedFrames": 420,
+      "initialSimulationMatches": true,
+      "reportSha256": "ace3861ce0b952767a8aa29605e1a4891297927cbfe0a6ab6f15424127087ee4"
+    },
+    {
+      "id": "tos",
+      "title": "Dizzy and The Other Side",
+      "sourceSha256": "f7e826f34fe0f1029ec745f6d874999be38e72de2009346bc60ef848d0c6421a",
+      "localizedSha256": "1e2646c3f4c4b870ccf691b48cab7feb5c924a90a59ad7fd9a5462896ccf9c96",
+      "sourceFrames": 420,
+      "localizedFrames": 420,
+      "initialSimulationMatches": true,
+      "reportSha256": "4d523fa18eb7a8b3d4274c209d4a2195e969ede302b097576ee2eaee8fb4a386"
+    },
+    {
+      "id": "treasure-island-dizzy-dizzyage-remake",
+      "title": "Treasure Island Dizzy",
+      "sourceSha256": "d484e9c0246dfb21c69aa8b8da1088b733847cc609c4ff10a0ec7adefb75ead2",
+      "localizedSha256": "04d106ec466606f3deba1cd5ee5c926bf1a5f20fd3a421f12345b17b872c3347",
+      "sourceFrames": 420,
+      "localizedFrames": 420,
+      "initialSimulationMatches": true,
+      "reportSha256": "6340c0bda267c543d8f78126160c19baf10d66d9d0d895ff950a170ae3e5f948"
+    },
+    {
+      "id": "tycoondizzy",
+      "title": "Tycoon Dizzy",
+      "sourceSha256": "dda4fcb159471e3357f9dd017c471840d40fdd8364d5a6bd7d27ec2c09f7257a",
+      "localizedSha256": "70cb4f59a3aca132c7cde22f0db5eb67c62a43a5773cc0ddd26423600da64847",
+      "sourceFrames": 420,
+      "localizedFrames": 420,
+      "initialSimulationMatches": true,
+      "reportSha256": "55fa38422a169c7686c4ee6b16044e95cd0096355ac00a34c7ccf0962b43e787"
+    },
+    {
+      "id": "volcano-island-dizzy",
+      "title": "Volcano Island Dizzy v1.4",
+      "sourceSha256": "7dd5f781860ed6d9f49a7709db8310ad47ffa8547e066c77bb274accf9366d06",
+      "localizedSha256": "ff83f81a06e7d4a28f376be042258682facffb58f3b4a2e941ed348c6c3c0656",
+      "sourceFrames": 420,
+      "localizedFrames": 420,
+      "initialSimulationMatches": true,
+      "reportSha256": "be6053f3133f61b3f89b7e3f0cc37750e29122be28bd596d8cd4cadecbb00729"
+    },
+    {
+      "id": "when-dizzy-met-daisy",
+      "title": "When Dizzy met Daisy",
+      "sourceSha256": "5ad7c65a4e843f2ac47039759729eca99063fe32c3791b2804701a67eda14da6",
+      "localizedSha256": "80bd2f5c158759908b56dd9bf04b19277d4f64747aac30290e29378bd4a6f6c1",
+      "sourceFrames": 420,
+      "localizedFrames": 420,
+      "initialSimulationMatches": true,
+      "reportSha256": "6e5168889c67eed842dfd62fd93017896950f569261f17f1e48c5da45c5ec9c8"
+    },
+    {
+      "id": "winter-world-dizzy",
+      "title": "Winter World Dizzy v1.33",
+      "sourceSha256": "28ab84fec0df782cd6689a67277c345ff959d22e804e4baf4155e0d5ee5c71f4",
+      "localizedSha256": "e749a28a1af6874a8f5c3319ebbca0bb4c66d430fd69b8878ac9dcdaf87f9b78",
+      "sourceFrames": 420,
+      "localizedFrames": 420,
+      "initialSimulationMatches": true,
+      "reportSha256": "97c41b82f3a1e23c2800f941716757a79cf301bcc3bdeb2262a0ef3eba56537e"
+    },
+    {
+      "id": "wnd",
+      "title": "Winter Nightmare Dizzy v1.0",
+      "sourceSha256": "da07654319da5173f6206e4409d1376a01873cb727c1d4a714d43fd5bbd68f25",
+      "localizedSha256": "24745731fd2c95ccd93c5bbb9b3dd3f7f57cc492bcfd368135ec27f58f80db8e",
+      "sourceFrames": 420,
+      "localizedFrames": 420,
+      "initialSimulationMatches": true,
+      "reportSha256": "70ce4c8830ceb3657defb8539ebe43a14c997de85a1ee1b504fd93700fc2f03a"
+    },
+    {
+      "id": "yolkfolk-prophecies",
+      "title": "Yolkfolk Prophesies",
+      "sourceSha256": "ca6520c93033ffc9b35a318cf57e794474855e59b2941e317cbc623485b380ce",
+      "localizedSha256": "c67f107712eedaa80091badef59688dda443fcd71b5c698ed96b102b94eaf41f",
+      "sourceFrames": 420,
+      "localizedFrames": 420,
+      "initialSimulationMatches": true,
+      "reportSha256": "bb5ae8e9568a0c80d9eab73c48915929f940d151a1fef51570a56a06a4269543"
+    },
+    {
+      "id": "yolkfolk-rangers",
+      "title": "Yolkfolk Rangers",
+      "sourceSha256": "da737d9d0634b0c30f87317b80e80ac760e52f6f494283db1821c34510c66d19",
+      "localizedSha256": "9aaa433c66d6a5541cfab6879f896a10ad36f6d0b6c8713d0a7e388ebbecc046",
+      "sourceFrames": 420,
+      "localizedFrames": 420,
+      "initialSimulationMatches": true,
+      "reportSha256": "cb706b39ae101c97601db706768c4a4f8435bfe979df1131ac67e016938b5e3c"
+    },
+    {
+      "id": "yolkfolkrescue_fixed",
+      "title": "Yolkfolk to the Rescue",
+      "sourceSha256": "e036d234fa2d37d120da1b577599161c8b8979d121303415aa171459b25320aa",
+      "localizedSha256": "ffed937499dc11be8e31edd0a239dc700356f2022b6e3650446b06937c286be6",
+      "sourceFrames": 420,
+      "localizedFrames": 420,
+      "initialSimulationMatches": true,
+      "reportSha256": "302152a402f142fdfaa0531b2cc4dc991c432be4271143158745e04c041f1dfb"
+    }
+  ]
+}

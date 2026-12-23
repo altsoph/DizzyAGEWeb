@@ -1,0 +1,22 @@
+{
+  "tool": "Built-in image_gen",
+  "date": "2026-12-05",
+  "references": [
+    "references/jabberwock.png: sprite design supplied by altsoph",
+    "references/dizzy.png: Dizzy idle sprite from Fantasy World Dizzy (DizzyAGE remake), Peter Teal"
+  ],
+  "variants": [
+    {
+      "file": "companions.png",
+      "prompt": "Use case: logo-brand. Create a pixel-art mascot logo for DizzyNewAGE, transparent background, NO lettering. Input 1 is the exact previously created Jabberwock dragon identity: moss green upright dragon, curled ochre neck and belly, burgundy wings, antenna-like horns, goofy face and ivory claws. Input 2 is Dizzy the small white egg hero with red boxing-glove hands and red boots. Combine them as two friendly companions: full-body dragon on right, Dizzy standing beside its left foot, about one third the dragon's height, dragon looking down toward Dizzy. Preserve distinctive original silhouettes and colours. Compact horizontal silhouette with complete wings, feet and tail, 8-bit adventure sprite style. Build on a coarse uniform pixel grid, hard-edged square pixels, limited palette with 3 shading levels per colour. Every visible pixel square should be at least 6x6 output pixels. No tiny detail, antialiasing, soft gradients, glow, shadow, scenery, lettering or border. Real alpha background, no checkerboard or grey backdrop."
+    },
+    {
+      "file": "curled.png",
+      "prompt": "Use case: logo-brand. Transparent pixel-art mascot logo for DizzyNewAGE, NO lettering. Use image1 as identity reference for our Jabberwock: green dragon with ochre curled long neck and belly, burgundy wings and red waistcoat, ivory claws, whisker-like horns and goofy eyes. Image2 is classic Dizzy, the white egg with red gloves and red boots. A DIFFERENT compact circular composition: dragon curls its long neck and tail into a loose protective arch around Dizzy, with Dizzy clearly visible standing at the centre, looking confident; complete full bodies, touching silhouettes but distinct heads. Dizzy about half dragon's visible body height. Chunky 8-bit adventure sprite style on a strict coarse square grid, limited vivid green/ochre/burgundy/white/red palette, 2-3 shades per colour. Hard edges, every pixel at least 8x8 output pixels, no subpixel noise, no antialiasing, no smooth shading, no glow, no ground, no added objects, no actual ring/badge border. Real alpha background, no checkerboard or grey."
+    },
+    {
+      "file": "tail.png",
+      "prompt": "Use case: logo-brand. A wide compact transparent 8-bit pixel-art mascot logo for DizzyNewAGE, NO lettering. The identity of our Jabberwock dragon is exactly reference1: moss-green upright dragon, curled ochre long neck and segmented belly, burgundy wings and red waistcoat, antenna-like horns, ivory claws, goofy eyes. Reference2 is classic Dizzy: small white egg, red gloves and red boots. NEW composition: Dizzy perched on the dragon's curled tail on the left, waving, while the dragon leans its smiling head toward him from the right, one folded wing behind. Both characters face outwards enough to read as a playful double portrait. Dizzy is about 50% the dragon's visible height, not tiny. Full bodies and all limbs stay within canvas. Wide low horizontal composition about 2:1, plenty of transparent margin, no surroundings. 8-bit adventure sprite style on a strict coarse square grid, limited vivid green, ochre, burgundy, white, red, black palette, 2-3 shades per colour. Hard square pixel corners, minimum 8x8 output pixel blocks, no antialiasing, tiny noise, soft shading, gradients, glow, lettering, frame, props, floor or backdrop. Real alpha background."
+    }
+  ]
+}

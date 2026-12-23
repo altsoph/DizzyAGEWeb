@@ -1,0 +1,21 @@
+{
+  "project": "Ayumi",
+  "original_author": "Peter Sovietov",
+  "javascript_port_author": "Alexander Kovalenko",
+  "license": "MIT",
+  "source": "https://github.com/alexanderk23/ayumi-js",
+  "revision": "3a1fb9120cc2c5ef8f538af59b46701e4c2305bb",
+  "c_reference": {
+    "source": "https://github.com/true-grue/ayumi",
+    "revision": "07c08b4874c359169e4a028edf73f046d8b763e2"
+  },
+  "files": {
+    "ayumi.js": "ded3df8aa2a063bd873ec0fedf167a2f2873034467a94aaa17441feb888b1ba8",
+    "LICENSE": "e45be409a54a64d7473d15d7d5638959c6c7e6ce90a9f013a7f89351709a3acf"
+  },
+  "adaptations": [
+    "ES module export",
+    "Noise period zero becomes one, matching the C reference",
+    "Reuse FIR views; no per-sample subarray allocations"
+  ]
+}

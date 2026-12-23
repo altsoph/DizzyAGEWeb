@@ -1,0 +1,24 @@
+{
+  "project": "Lhasa",
+  "author": "Simon Howard",
+  "license": "ISC",
+  "source": "https://github.com/fragglet/lhasa",
+  "revision": "75ed83559f23e9538e0045c62f53f77ab03d03d6",
+  "source_files": {
+    "lib/lh5_decoder.c": "a122e6ab8ebd446cabe1e94792fdb4679a0fb0e945767570cb13c9fa23363b08",
+    "lib/lh_new_decoder.c": "ce73cf813c60b49a3be9a2af010a9a051631e3c3a194a172893c4f12fdeb26c6",
+    "lib/tree_decode.c": "d51ad3e956ddaac4bb85766163c5c0c30921011fc6e77eba3010f1d3fa60c1d2",
+    "lib/bit_stream_reader.c": "5dce5a49905f9d4e829e57b650f3bb94c89fa6e5b2f4faa2dadcdbf4a38aaf1e",
+    "lib/lha_file_header.c": "a7852868f244f6fe6f5d32178bb8f9164c1b4a22f209ca8d6f25cca164b9cb2c",
+    "COPYING.md": "bf7b055c63205cfc1fea175ea7638f7e7f237bab3eabf2a9fd2bb5c8872edefb"
+  },
+  "adaptation": "src/engine/lh5.js",
+  "scope": "LH5 blocks, prefix trees, bounded bit reader and a single level-0 LHA member",
+  "changes": [
+    "JavaScript Uint8Array input/output; no filesystem extraction",
+    "Reject malformed/incomplete trees and empty blocks",
+    "64 MiB uncompressed-size limit",
+    "Retain existing player tolerance of missing header checksum/CRC",
+    "Throw on truncated bit reads instead of fabricating zero padding"
+  ]
+}

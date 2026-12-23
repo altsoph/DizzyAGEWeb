@@ -1,0 +1,51 @@
+{
+  "game": "Dizzy X - Journey to Russia (DizzyAGE remake)",
+  "author": "VK007",
+  "version": "1.01",
+  "page": "https://yolkfolk.com/game.php?slug=dizzy-x-journey-to-russia-dizzyage-remake",
+  "archive": "https://yolkfolk.com/download.php?id=2909",
+  "files": [
+    {
+      "file": "dizzy-x-menu.png",
+      "source": "dizzy.pak/data/tiles/menu/1 menu.tga",
+      "operation": "TGA decoded to PNG",
+      "sha256": "29c5c91a943dda7824f5d5ccac1cf92260ae39128daf0efbc14fd101e50f9417"
+    },
+    {
+      "file": "dizzy-x-wood.png",
+      "source": "dizzy.pak/data/tiles/build/125 woods.tga",
+      "operation": "TGA decoded to PNG",
+      "sha256": "289d125d66ff171cc6af38eeff1d3b69111803150af2e721b66ad241dc6241d7"
+    },
+    {
+      "file": "ribbon-frame.png",
+      "source": "dizzy-x-menu.png",
+      "box": [
+        32,
+        64,
+        288,
+        218
+      ],
+      "operation": "Unchanged source pixel extraction",
+      "sha256": "dd973b5c3fa80990279f2c31fe6cbe8290da24203a03af25a744d14f50794fdd"
+    },
+    {
+      "file": "timber-frame.png",
+      "source": "dizzy-x-wood.png",
+      "cornerBox": [
+        0,
+        0,
+        8,
+        8
+      ],
+      "beamBox": [
+        8,
+        0,
+        16,
+        8
+      ],
+      "operation": "24x24 border atlas: corners and beams rotated in 90-degree steps; no recolouring",
+      "sha256": "0751662a6521f7967d5d591f60fd44399cd6781d11054634ffce79b5a9604e89"
+    }
+  ]
+}

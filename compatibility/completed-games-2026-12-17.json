@@ -1,0 +1,210 @@
+{
+  "asOf": "2026-12-17",
+  "count": 25,
+  "source": "Explicit report by altsoph; names normalized against the local Yolkfolk catalogue. Catalogue version is not a claim about the exact build played.",
+  "deduplication": "ToS is Dizzy and the Other Side. enchanted day is Enchanting Day Dizzy, as named in earlier play reports.",
+  "games": [
+    {
+      "id": "dizzy-and-the-emerald-eye",
+      "title": "Dizzy and the Emerald Eye",
+      "author": "Peter Teal",
+      "catalogueVersion": "3.0",
+      "page": "https://yolkfolk.com/game.php?slug=dizzy-and-the-emerald-eye",
+      "evidence": "Author-reported completed playthrough, 2026-12-17; not an automated/native replay."
+    },
+    {
+      "id": "dizzy-and-the-other-side",
+      "title": "Dizzy and the Other Side",
+      "author": "Alexandru Simion",
+      "catalogueVersion": "1.2",
+      "page": "https://yolkfolk.com/game.php?slug=dizzy-and-the-other-side",
+      "evidence": "Author-reported completed playthrough, 2026-12-17; not an automated/native replay."
+    },
+    {
+      "id": "dizzy-and-the-ring-of-zaks",
+      "title": "Dizzy and the Ring of Zaks",
+      "author": "trz",
+      "catalogueVersion": "1.05",
+      "page": "https://yolkfolk.com/game.php?slug=dizzy-and-the-ring-of-zaks",
+      "evidence": "Author-reported completed playthrough, 2026-12-17; not an automated/native replay.",
+      "reportedVersion": "1.05"
+    },
+    {
+      "id": "dizzy-at-alfred-s-bank",
+      "title": "Dizzy at Alfred's Bank",
+      "author": "Ross Mayhew",
+      "catalogueVersion": "1.0",
+      "page": "https://yolkfolk.com/game.php?slug=dizzy-at-alfred-s-bank",
+      "evidence": "Author-reported completed playthrough, 2026-12-17; not an automated/native replay."
+    },
+    {
+      "id": "dizzy-goes-to-khimki-ru",
+      "title": "Dizzy Goes to Khimki [RU]",
+      "author": "yuriy",
+      "catalogueVersion": "1.1",
+      "page": "https://yolkfolk.com/game.php?slug=dizzy-goes-to-khimki-ru",
+      "evidence": "Author-reported completed playthrough, 2026-12-17; not an automated/native replay."
+    },
+    {
+      "id": "dizzy-x-journey-to-russia-dizzyage-remake",
+      "title": "Dizzy X - Journey to Russia (DizzyAGE Remake)",
+      "author": "VK007",
+      "catalogueVersion": "1.01",
+      "page": "https://yolkfolk.com/game.php?slug=dizzy-x-journey-to-russia-dizzyage-remake",
+      "evidence": "Author-reported completed playthrough, 2026-12-17; not an automated/native replay."
+    },
+    {
+      "id": "dizzy-xii-dizzy-underground-dizzyage-remake",
+      "title": "Dizzy XII - Dizzy Underground (DizzyAGE Remake)",
+      "author": "VK007",
+      "catalogueVersion": "1.12",
+      "page": "https://yolkfolk.com/game.php?slug=dizzy-xii-dizzy-underground-dizzyage-remake",
+      "evidence": "Author-reported completed playthrough, 2026-12-17; not an automated/native replay."
+    },
+    {
+      "id": "dizzy-z",
+      "title": "Dizzy Z",
+      "author": "Cyco",
+      "catalogueVersion": "1.0",
+      "page": "https://yolkfolk.com/game.php?slug=dizzy-z",
+      "evidence": "Author-reported completed playthrough, 2026-12-17; not an automated/native replay."
+    },
+    {
+      "id": "dizzy-night-at-the-museum",
+      "title": "Dizzy - Night at the Museum",
+      "author": "trz",
+      "catalogueVersion": "2.21",
+      "page": "https://yolkfolk.com/game.php?slug=dizzy-night-at-the-museum",
+      "evidence": "Author-reported completed playthrough, 2026-12-17; not an automated/native replay."
+    },
+    {
+      "id": "dizzy-the-last-hero",
+      "title": "Dizzy - The Last Hero",
+      "author": "trz",
+      "catalogueVersion": "2.31",
+      "page": "https://yolkfolk.com/game.php?slug=dizzy-the-last-hero",
+      "evidence": "Author-reported completed playthrough, 2026-12-17; not an automated/native replay."
+    },
+    {
+      "id": "dizzy-in-the-dungeons-dizzyage-remake",
+      "title": "Dizzy in the Dungeons (DizzyAGE Remake)",
+      "author": "Dr. Titus",
+      "catalogueVersion": "2.1",
+      "page": "https://yolkfolk.com/game.php?slug=dizzy-in-the-dungeons-dizzyage-remake",
+      "evidence": "Author-reported completed playthrough, 2026-12-17; not an automated/native replay."
+    },
+    {
+      "id": "dream-world-dizzy",
+      "title": "Dream World Dizzy",
+      "author": "Jamie Douglas",
+      "catalogueVersion": "1.3",
+      "page": "https://yolkfolk.com/game.php?slug=dream-world-dizzy",
+      "evidence": "Author-reported completed playthrough, 2026-12-17; not an automated/native replay."
+    },
+    {
+      "id": "enchanting-day-dizzy",
+      "title": "Enchanting Day Dizzy",
+      "author": "Matthew Lee",
+      "catalogueVersion": "1.02",
+      "page": "https://yolkfolk.com/game.php?slug=enchanting-day-dizzy",
+      "evidence": "Author-reported completed playthrough, 2026-12-17; not an automated/native replay."
+    },
+    {
+      "id": "enlightening-times-dizzy",
+      "title": "Enlightening Times Dizzy",
+      "author": "Matthew Lee",
+      "catalogueVersion": "1.03",
+      "page": "https://yolkfolk.com/game.php?slug=enlightening-times-dizzy",
+      "evidence": "Author-reported completed playthrough, 2026-12-17; not an automated/native replay."
+    },
+    {
+      "id": "fantasy-world-daisy",
+      "title": "Fantasy World Daisy",
+      "author": "Steve Rennie",
+      "catalogueVersion": "1.1",
+      "page": "https://yolkfolk.com/game.php?slug=fantasy-world-daisy",
+      "evidence": "Author-reported completed playthrough, 2026-12-17; not an automated/native replay."
+    },
+    {
+      "id": "ghastly-getaway-dizzy-original",
+      "title": "Ghastly Getaway Dizzy (Original)",
+      "author": "Pogie",
+      "catalogueVersion": "1.1",
+      "page": "https://yolkfolk.com/game.php?slug=ghastly-getaway-dizzy-original",
+      "evidence": "Author-reported completed playthrough, 2026-12-17; not an automated/native replay."
+    },
+    {
+      "id": "grogg-island-dizzy",
+      "title": "Grogg Island Dizzy",
+      "author": "Matt Huckvale",
+      "catalogueVersion": "1.1",
+      "page": "https://yolkfolk.com/game.php?slug=grogg-island-dizzy",
+      "evidence": "Author-reported completed playthrough, 2026-12-17; not an automated/native replay."
+    },
+    {
+      "id": "illusion-island-dizzy",
+      "title": "Illusion Island Dizzy",
+      "author": "Jamie Douglas",
+      "catalogueVersion": "1.15",
+      "page": "https://yolkfolk.com/game.php?slug=illusion-island-dizzy",
+      "evidence": "Author-reported completed playthrough, 2026-12-17; not an automated/native replay."
+    },
+    {
+      "id": "log-cabin-dizzy-original",
+      "title": "Log Cabin Dizzy (Original)",
+      "author": "Jamie Douglas",
+      "catalogueVersion": "1.0",
+      "page": "https://yolkfolk.com/game.php?slug=log-cabin-dizzy-original",
+      "evidence": "Author-reported completed playthrough, 2026-12-17; not an automated/native replay."
+    },
+    {
+      "id": "lost-woods-dizzy-dizzyage-remake",
+      "title": "Lost Woods Dizzy (DizzyAGE Remake)",
+      "author": "Yuri Utiansky, Alexander Utiansky",
+      "catalogueVersion": "2.0",
+      "page": "https://yolkfolk.com/game.php?slug=lost-woods-dizzy-dizzyage-remake",
+      "evidence": "Author-reported completed playthrough, 2026-12-17; not an automated/native replay."
+    },
+    {
+      "id": "magic-star-dizzy",
+      "title": "Magic Star Dizzy",
+      "author": "Jamie Douglas",
+      "catalogueVersion": "1.28",
+      "page": "https://yolkfolk.com/game.php?slug=magic-star-dizzy",
+      "evidence": "Author-reported completed playthrough, 2026-12-17; not an automated/native replay."
+    },
+    {
+      "id": "mystic-forest-dizzy",
+      "title": "Mystic Forest Dizzy",
+      "author": "Jamie Douglas",
+      "catalogueVersion": "1.02",
+      "page": "https://yolkfolk.com/game.php?slug=mystic-forest-dizzy",
+      "evidence": "Author-reported completed playthrough, 2026-12-17; not an automated/native replay.",
+      "reportedVersion": "1.02"
+    },
+    {
+      "id": "rail-road-dizzy",
+      "title": "Rail Road Dizzy",
+      "author": "Jamie Douglas",
+      "catalogueVersion": "1.2",
+      "page": "https://yolkfolk.com/game.php?slug=rail-road-dizzy",
+      "evidence": "Author-reported completed playthrough, 2026-12-17; not an automated/native replay."
+    },
+    {
+      "id": "summer-blast-dizzy",
+      "title": "Summer Blast Dizzy",
+      "author": "Colin Page",
+      "catalogueVersion": "1.04",
+      "page": "https://yolkfolk.com/game.php?slug=summer-blast-dizzy",
+      "evidence": "Author-reported completed playthrough, 2026-12-17; not an automated/native replay."
+    },
+    {
+      "id": "winter-world-dizzy",
+      "title": "Winter World Dizzy",
+      "author": "Jamie Douglas",
+      "catalogueVersion": "1.33",
+      "page": "https://yolkfolk.com/game.php?slug=winter-world-dizzy",
+      "evidence": "Author-reported completed playthrough, 2026-12-17; not an automated/native replay."
+    }
+  ]
+}

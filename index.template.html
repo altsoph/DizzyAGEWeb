@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="en" data-frame="ribbon" data-tabs="blocks" data-accent="gold">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#191919">
+  <title>DizzyAGE Web</title>
+  <!-- SOCIAL_META -->
+  <link rel="icon" type="image/x-icon" href="assets/credits/altsoph.ico">
+  <link rel="stylesheet" href="assets/style.css">
+  <link rel="stylesheet" href="assets/appearance.css">
+</head>
+<body>
+<main>
+  <header class="site-header"><span class="brand">Dizzy<span id="secret-trigger" data-secret-trigger>A</span>GE <span>Web</span></span><span id="tab-notice" role="status" aria-live="polite"></span><button id="report-bug" type="button">Report a bug</button><a class="repository-link" href="https://github.com/altsoph/DizzyAGEWeb" target="_blank" rel="noopener noreferrer" aria-label="DizzyAGE Web repository on GitHub">GitHub</a></header>
+
+  <section class="game-picker" aria-label="Choose a game">
+    <div class="picker-actions">
+      <button id="choose-file">Open game</button><input id="package" type="file" accept=".zip,.pak" hidden>
+      <button id="choose-url">Open URL</button><button id="open-library">Game library</button>
+      <p class="source-name"><span id="source-name">No file selected</span></p>
+      <button id="start" class="primary" disabled>Load game</button>
+      <button id="clear-game" title="Unload the current game and clear reload recovery. Native save slots and downloaded state files are kept.">Clear game</button>
+    </div>
+    <p class="load" id="loading" role="status"></p>
+  </section>
+
+  <div id="player-tabs" class="tab-list" role="tablist" aria-label="Player sections">
+    <button id="tab-game" type="button" role="tab" data-tab="game" aria-controls="game-panel" aria-selected="true" tabindex="0">Game</button>
+    <button id="tab-map" type="button" role="tab" data-tab="map" aria-controls="map-panel" aria-selected="false" tabindex="-1">Map</button>
+    <button id="tab-dialogues" type="button" role="tab" data-tab="dialogues" aria-controls="journal-panel" aria-selected="false" tabindex="-1">Dialogues <span id="journal-count" class="tab-count">0</span></button>
+    <button id="tab-saves" type="button" role="tab" data-tab="saves" aria-controls="saves" aria-selected="false" tabindex="-1">Saves</button>
+    <button id="tab-settings" type="button" role="tab" data-tab="settings" aria-controls="settings-panel" aria-selected="false" tabindex="-1" data-secret hidden>Settings</button>
+    <button id="tab-collectibles" type="button" role="tab" data-tab="collectibles" aria-controls="collectible-panel" aria-selected="false" tabindex="-1" data-secret hidden>Collectibles</button>
+    <button id="tab-help" type="button" role="tab" data-tab="help" aria-controls="player-help" aria-selected="false" tabindex="-1" data-secret hidden>Help</button>
+    <button id="tab-diagnostics" type="button" role="tab" data-tab="diagnostics" aria-controls="diagnostics" aria-selected="false" tabindex="-1" data-secret hidden>Diagnostics</button>
+  </div>
+  <p id="status" role="status">Choose a game above.</p>
+  <details id="audio-warnings" hidden><summary id="audio-warning-summary">Audio warnings</summary><ul id="audio-warning-list"></ul></details>
+
+  <section id="game-panel" class="tab-panel" role="tabpanel" aria-labelledby="tab-game" tabindex="0">
+  <section class="intro" aria-label="Current game"><h1 id="game-title">No game loaded</h1><p id="author"></p></section>
+  <div class="player" id="player">
+    <canvas id="screen" width="320" height="240" tabindex="0" aria-label="Game screen. Arrow keys or WASD move and navigate, J jumps, Enter or Space performs an action, Escape opens the game menu."></canvas>
+    <canvas id="support-overlay" width="320" height="240" aria-hidden="true" hidden></canvas>
+    <canvas id="hint-overlay" width="320" height="240" aria-hidden="true" hidden></canvas>
+    <div class="welcome" id="welcome"><img class="mascot" data-mascot src="assets/logos/tail.png" alt="Dizzy and the Jabberwock"><h2 class="welcome-brand">Dizzy<span data-secret-trigger>A</span>GE <span>Web</span></h2><p>Open a ZIP or PAK, or choose from the game library.</p></div>
+    <button id="resume" class="resume" hidden>Click to return to the game</button>
+    <div id="game-website" class="game-website" role="status" hidden><a id="website-link" target="_blank" rel="noopener noreferrer"></a><button id="dismiss-website" aria-label="Dismiss game website link">Dismiss</button></div>
+  </div>
+
+  <div class="toolbar">
+
+    <div class="playback-controls">
+      <div class="volume-control"><label for="volume">Volume</label><input id="volume" type="range" min="0" max="100" step="1" value="50" aria-valuetext="50%"><output id="volume-value" for="volume">50%</output></div>
+      <button id="mute" aria-pressed="false" disabled>Sound on</button>
+      <label id="language-control" class="language-control" hidden>Language <select id="game-language" aria-label="Game language" disabled><option value="en">English</option><option value="ru">Русский</option></select></label>
+      <button id="fullscreen" disabled>Full screen</button>
+      <button id="restart" disabled>Restart</button>
+    </div>
+  </div>
+
+    <div id="navigation-tools" class="navigation-tools" hidden><label class="check-option"><input id="show-supports" type="checkbox" aria-describedby="support-key"> Show supporting surfaces</label><span id="support-key" class="help-text"><span class="support-solid">Solid</span> · <span class="support-soft">One-way</span> · <span class="support-spring">Spring</span> · <span class="support-moving">Object platform</span></span></div>
+    <p class="help-text game-controls">Arrows / WASD: move &middot; J: jump &middot; Enter / Space: action &middot; Esc: menu</p>
+  </section>
+
+  <section id="map-panel" class="tab-panel" role="tabpanel" aria-labelledby="tab-map" tabindex="0" hidden>
+
+    <div class="map-toolbar">
+      <p id="map-status" role="status">Load a game to generate its map.</p>
+      <div><label class="check-option"><input id="map-show-all" type="checkbox" disabled aria-describedby="map-help"> Show full map</label><label>Coordinates <select id="map-coordinates" disabled aria-describedby="map-help"><option value="0">From 0,0</option><option value="1">From 1,1</option></select></label><label>Zoom <select id="map-zoom" disabled><option value="fit">Fit</option><option value="1">1×</option><option value="2">2×</option><option value="4">4×</option><option value="quarter">25% of original</option><option value="half">50% of original</option><option value="three-quarter">75% of original</option><option value="native">100% · original pixels</option></select></label><button id="map-refresh" disabled>Refresh map</button><button id="map-save" disabled>Save PNG</button></div>
+    </div>
+    <div id="map-scroll" class="map-scroll" tabindex="0" role="region" aria-label="Scrollable world map" hidden><canvas id="map-screen" width="1" height="1" role="img" aria-label="World map" hidden></canvas></div>
+    <div class="map-caption"><p id="map-location"></p><p id="map-hover">Hover over a room for its name.</p></div>
+    <div id="map-teleport" hidden><p class="help-text">Point at a destination and tap <kbd>T</kbd> twice to teleport. The pointer places the centre of the player, with horizontal alignment to the game's movement grid. Use 100% zoom for precision; solid walls block placement. Teleporting bypasses the intended route and can skip quests.</p><p id="teleport-status" role="status" aria-live="polite"></p></div>
+    <p class="help-text" id="map-help"><span class="map-key" aria-hidden="true"></span> Current room · White dot: you. Unvisited rooms stay hidden unless Show full map is selected, including in PNG exports. Refresh after scenery changes. The coordinate setting also applies to collectible hints.</p>
+  </section>
+
+  <section id="journal-panel" class="tab-panel" role="tabpanel" aria-labelledby="tab-dialogues" tabindex="0" hidden>
+
+    <div class="journal-controls"><label>Search messages or rooms <input id="journal-search" type="search" disabled autocomplete="off"></label><button id="journal-latest" disabled>Latest</button><button id="journal-export" disabled>Download TXT</button><button id="journal-return" disabled>Return to game</button></div>
+    <p id="journal-status" role="status">Load a game to start its journal.</p>
+    <button id="journal-more" hidden>Show older messages</button>
+    <ol id="journal-entries" tabindex="0" aria-label="Dialogue and story history"></ol>
+    <p class="help-text journal-help">Dialogue and story messages, with their rooms. The game pauses while this tab is open; use Return to game to continue. Remember session keeps the journal. Loading an older game save retains recorded messages; restarting clears them.</p>
+  </section>
+
+  <section id="saves" class="tab-panel" role="tabpanel" aria-labelledby="tab-saves" tabindex="0" hidden>
+
+    <h2>Player state</h2>
+    <div class="state-actions"><button id="save-state" disabled aria-describedby="state-file-help">Save state</button><button id="load-state" aria-describedby="state-file-help" title="Open a .dizzy-state file and replace the current session">Load state</button><input id="state-file" type="file" accept=".dizzy-state" hidden></div>
+    <p id="state-file-status" class="state-file-status" role="status" hidden></p>
+    <p id="state-file-help"><strong>Save state</strong> downloads a <code>.dizzy-state</code> file with the game, current progress, map discovery, collectible tracking, journal and settings. It works during dialogue and in games without a save menu. <strong>Load state</strong> replaces the current session and restores it paused, without needing the original ZIP. You can move this file to another browser.</p>
+    <h2>Remember session</h2>
+    <div class="settings-controls"><label class="check-option"><input id="remember-session" type="checkbox" checked aria-describedby="session-help"> Remember session</label><span id="session-status" class="reload-status" role="status"></span></div>
+    <p class="help-text" id="session-help">Remember session restores the game paused after a reload. Checkpoints are saved periodically and when you pause or leave; a crash can lose recent progress. Turning it off removes reload recovery, but keeps the game’s save slots.</p>
+    <h2>Game save files</h2>
+    <p>Back up or import the game’s own <code>.gam</code> files. These are separate from full player states.</p>
+    <div id="slots"></div>
+    <label class="import">Import into <select id="slot"><option value="1">Slot 1</option><option value="2">Slot 2</option><option value="3">Slot 3</option></select> <input type="file" id="import" accept=".gam" disabled></label>
+    <p><button id="previous-state" disabled>Download state before update</button></p>
+    <p id="save-status" role="status"></p>
+  </section>
+
+  <section id="settings-panel" class="tab-panel" role="tabpanel" aria-labelledby="tab-settings" tabindex="0" hidden>
+
+    <div class="settings-controls">
+      <label class="check-option"><input id="infinite-lives" type="checkbox" aria-describedby="lives-help"> Infinite lives</label>
+      <label class="check-option"><input id="freeze-energy" type="checkbox" aria-describedby="energy-help"> Freeze energy</label>
+
+    </div>
+    <p class="help-text" id="lives-help">Infinite lives keeps spare lives available. Damage and respawns still happen.</p>
+    <p class="help-text" id="energy-help">Freeze energy prevents energy loss; it does not refill energy. Healing and loading saved energy still work.</p>
+
+    <p><button id="hide-advanced">Hide advanced tabs</button></p>
+  </section>
+
+  <section id="collectible-panel" class="tab-panel" role="tabpanel" aria-labelledby="tab-collectibles" tabindex="0" hidden>
+
+    <div class="hint-controls">
+      <label class="check-option"><input id="hint-enabled" type="checkbox" disabled> Enable hints</label>
+      <canvas id="hint-preview" width="32" height="32" role="img" aria-label="Collection appearance"></canvas>
+      <label>Collection <select id="hint-collection" disabled></select></label>
+      <label>Hint <select id="hint-mode" disabled><option value="nudge">Nudge</option><option value="room">Show rooms</option><option value="spot">Show spots</option></select></label>
+    </div>
+    <div class="hint-controls"><label class="check-option"><input id="hint-unexplored" type="checkbox" disabled> Include unexplored rooms</label><label class="check-option"><input id="hint-all-groups" type="checkbox" disabled> Show all object groups</label></div>
+    <p id="hint-status" role="status">Load a game to find collectible groups.</p>
+    <p id="hint-nudge" role="status"></p>
+    <ul id="hint-rooms" aria-label="Collectible locations"></ul>
+    <p class="help-text hint-help">Mint outlines mark pickups; dashed gold outlines mark places to examine. Some need earlier actions. Unknown collection states have no exact outline, and unverified groups may include scenery. Found items include those already used or handed over. Older saves can have incomplete tracking.</p>
+  </section>
+
+  <section id="player-help" class="tab-panel" role="tabpanel" aria-labelledby="tab-help" tabindex="0" hidden>
+
+    <div class="controls" aria-label="Game controls"><div><kbd>Arrows</kbd> <kbd>WASD</kbd><span>Move / navigate</span></div><div><kbd>J</kbd><span>Jump</span></div><div><kbd>Enter</kbd> <kbd>Space</kbd><span>Action / select</span></div><div><kbd>Esc</kbd><span>Game menu</span></div></div>
+    <p>W / ↑ also jumps in games that use Up for jumping. J is the separate jump key. Letter controls work in any keyboard language. Click the game to resume after using page controls.</p>
+    <p>Open a ZIP or PAK, or use a direct archive URL. URL loading requires the host to allow cross-site requests; otherwise download the archive and use Open game. Game files are processed on this device. Compatible bilingual packages offer a language selector during play and share progress and save slots between languages.</p>
+
+    <p>Games with a save menu also store their save slots in this browser, independently of Remember session. Use Saves to back them up. Compatible game updates preserve saves when the author declares support. To update a snapshot, load it and then open the new game package; the previous state remains available under Saves.</p>
+    <p>Volume controls all game sound. Sound off mutes without changing the level. If a game requests a website, its link appears over the screen for you to open or dismiss.</p>
+  </section>
+
+  <section id="diagnostics" class="tab-panel" role="tabpanel" aria-labelledby="tab-diagnostics" tabindex="0" hidden>
+
+    <p>Download technical details or record a trace to help investigate a problem.</p>
+    <pre id="stats">Player not started.</pre>
+    <div class="diagnostic-actions"><button id="snapshot" disabled>Download diagnostics</button><button id="record" disabled>Record trace</button><button id="trace" disabled>Download trace</button></div>
+  </section>
+
+  <!-- CREDITS_FOOTER -->
+</main>
+<dialog id="url-dialog" aria-labelledby="url-title">
+  <form id="url-form">
+    <div class="dialog-heading"><h2 id="url-title">Open archive URL</h2><button id="url-close" type="button">Close</button></div>
+    <label class="field">Direct ZIP or PAK link<input id="archive-url" type="url" required placeholder="https://example.com/game.zip" autocomplete="url"></label>
+    <p class="help-text">The host must allow browser downloads from other sites (CORS). If it does not, download the file and use Open game.</p>
+    <div class="dialog-actions"><button id="url-submit" type="submit" class="primary">Download &amp; load</button><button id="url-cancel" type="button" hidden>Cancel download</button><a id="url-download" target="_blank" rel="noopener noreferrer" hidden>Download directly</a></div>
+    <progress id="url-progress" aria-label="Archive download progress" hidden></progress>
+    <p id="url-status" role="status" aria-live="polite"></p>
+  </form>
+</dialog>
+<dialog id="library-dialog" class="library-dialog" aria-labelledby="library-title">
+  <div class="dialog-heading"><h2 id="library-title">Game library</h2><button id="library-close">Close</button></div>
+  <p class="help-text">Original releases on Yolkfolk. Download a ZIP, then <button id="library-open-file" class="inline-button">Open game</button>. Yolkfolk currently blocks direct loading into other sites.</p>
+  <div class="library-filter"><label class="field">Search games or authors<input id="library-search" type="search" autocomplete="off"></label><span id="library-count" role="status"></span></div>
+  <div id="library-list"></div>
+</dialog>
+
+<dialog id="bug-dialog" aria-labelledby="bug-title">
+  <div class="dialog-heading"><h2 id="bug-title">Report a bug</h2><button id="bug-close" type="button">Close</button></div>
+  <p>Describe the problem, then email the report to <a href="mailto:altsoph@gmail.com">altsoph@gmail.com</a>. You can also copy or download it. Nothing is sent automatically.</p>
+  <label class="field">Summary<input id="bug-summary" type="text" maxlength="140" autocomplete="off"></label>
+  <label class="field">Steps to reproduce<textarea id="bug-steps" rows="3" maxlength="2400"></textarea></label>
+  <div class="bug-columns">
+    <label class="field">Expected behaviour<textarea id="bug-expected" rows="2" maxlength="1200"></textarea></label>
+    <label class="field">Actual behaviour<textarea id="bug-actual" rows="2" maxlength="1200"></textarea></label>
+  </div>
+  <label class="field">Report preview<textarea id="bug-preview" rows="7" readonly></textarea></label>
+  <p class="help-text">The report includes the player version, browser, game and last error. Game files and saved states are not attached. A .dizzy-state contains game files; share it separately only when requested.</p>
+  <div class="dialog-actions"><a id="bug-email" href="mailto:altsoph@gmail.com">Email report</a><button id="bug-copy" type="button">Copy report</button><button id="bug-download" type="button">Download report</button></div>
+  <p id="bug-status" role="status" aria-live="polite"></p>
+</dialog>
+
+<!-- PLAYER_SCRIPT -->
+</body>
+</html>

@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="robots" content="noindex">
+  <title>DizzyAGE Web — social preview artwork</title>
+  <style>
+    *{box-sizing:border-box}html,body{margin:0;width:1200px;height:630px;overflow:hidden}
+    body{background:#141414;color:#e8e6e1;font-family:Arial,Helvetica,sans-serif}
+    main{position:relative;width:1176px;height:606px;margin:12px;padding:38px 42px;border:16px solid transparent;border-image:url(skin/ribbon-frame.png) 8 / 16px / 0 round}
+    .by{display:flex;align-items:center;gap:12px;font-size:22px;color:#c7c4bd}
+    .by img{image-rendering:pixelated;width:32px;height:32px}
+    .by small{font-size:19px;color:#aaa8a2}
+    h1{font-size:106px;font-weight:750;letter-spacing:-5px;line-height:1.04;margin:0 0 34px}
+    h1 span{color:#e4c078}
+    .description{font-size:39px;line-height:1.25;margin:0;color:#e8e6e1;letter-spacing:-.3px;max-width:460px}
+    .features{font-size:23px;line-height:1.5;color:#aaa8a2;margin:24px 0 0;max-width:430px}
+    .repository{display:inline-block;margin-top:22px;font-size:21px;color:#e4c078;text-decoration:none}
+    .mascot{position:absolute;right:36px;top:172px;width:540px;height:280px;object-fit:contain;image-rendering:pixelated}
+    footer{position:absolute;left:42px;right:42px;bottom:26px;display:grid;grid-template-columns:230px 380px 1fr;gap:24px;align-items:center;border-top:1px solid #494741;padding-top:22px}
+    .engine{display:flex;align-items:center;gap:13px;font-size:20px;line-height:1.45;color:#c7c4bd}
+    .engine strong{font-size:19px;font-weight:600;color:#e4c078}
+    .engine img{height:58px;width:35px;image-rendering:pixelated}
+    .original{display:flex;flex-direction:column;align-items:flex-start;gap:8px;font-size:20px;color:#c7c4bd;white-space:nowrap}
+    .original img{width:158px;height:36px;object-fit:contain}
+  </style>
+</head>
+<body>
+  <main>
+    <h1>DizzyAGE <span>Web</span></h1>
+    <p class="description">DizzyAGE adventures<br>in your browser.</p>
+    <p class="features">Game library · Maps · Saves<br>Play online or offline.</p>
+    <a class="repository" href="https://github.com/altsoph/DizzyAGEWeb">github.com/altsoph/DizzyAGEWeb</a>
+    <img class="mascot" src="logos/tail.png" alt="Dizzy perched on the Jabberwock’s tail">
+    <footer>
+      <span class="by"><img src="credits/altsoph.ico" alt=""><span>by altsoph<br><small>altsoph.com</small></span></span>
+      <span class="engine"><img src="credits/dizzyage.gif" alt=""><span><strong>DizzyAGE</strong><br>Alexandru &amp; Cristina Simion</span></span>
+      <span class="original"><img src="credits/oliver-twins.webp" alt="The Oliver Twins"><span>Dizzy · Philip &amp; Andrew Oliver</span></span>
+    </footer>
+  </main>
+</body>
+</html>
